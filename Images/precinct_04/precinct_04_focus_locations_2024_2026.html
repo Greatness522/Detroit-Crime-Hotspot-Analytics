@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_762a44262971de8d6460c8b6c50740d1 {
+                #map_b87c9b6faec2f204e7f07b947f7538e5 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -259,14 +259,14 @@
 <body>
     
     
-            <div class="folium-map" id="map_762a44262971de8d6460c8b6c50740d1" ></div>
+            <div class="folium-map" id="map_b87c9b6faec2f204e7f07b947f7538e5" ></div>
         
 </body>
 <script>
     
     
-            var map_762a44262971de8d6460c8b6c50740d1 = L.map(
-                "map_762a44262971de8d6460c8b6c50740d1",
+            var map_b87c9b6faec2f204e7f07b947f7538e5 = L.map(
+                "map_b87c9b6faec2f204e7f07b947f7538e5",
                 {
                     center: [42.31668859456215, -83.12207581419975],
                     crs: L.CRS.EPSG3857,
@@ -283,7 +283,7 @@
 
         
     
-            var tile_layer_15b2746a44a273894aa1a226399403e8 = L.tileLayer(
+            var tile_layer_9b8501e2ce2b98a57c446852f4fb165f = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -300,46 +300,46 @@
             );
         
     
-            tile_layer_15b2746a44a273894aa1a226399403e8.addTo(map_762a44262971de8d6460c8b6c50740d1);
+            tile_layer_9b8501e2ce2b98a57c446852f4fb165f.addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-    var color_map_030b32313cf959e5a50a8d12e566a5ec = {};
+    var color_map_10c933422b1050b3196b24fcf15b02ed = {};
 
     
-    color_map_030b32313cf959e5a50a8d12e566a5ec.color = d3.scale.threshold()
+    color_map_10c933422b1050b3196b24fcf15b02ed.color = d3.scale.threshold()
               .domain([0.10946876021496382, 0.10968514954788909, 0.10990153888081436, 0.11011792821373963, 0.1103343175466649, 0.11055070687959016, 0.11076709621251543, 0.11098348554544069, 0.11119987487836595, 0.11141626421129122, 0.11163265354421649, 0.11184904287714176, 0.11206543221006703, 0.1122818215429923, 0.11249821087591756, 0.11271460020884283, 0.1129309895417681, 0.11314737887469337, 0.11336376820761863, 0.11358015754054389, 0.11379654687346916, 0.11401293620639442, 0.11422932553931969, 0.11444571487224496, 0.11466210420517023, 0.1148784935380955, 0.11509488287102076, 0.11531127220394603, 0.1155276615368713, 0.11574405086979657, 0.11596044020272184, 0.11617682953564709, 0.11639321886857236, 0.11660960820149763, 0.1168259975344229, 0.11704238686734816, 0.11725877620027343, 0.1174751655331987, 0.11769155486612397, 0.11790794419904924, 0.1181243335319745, 0.11834072286489977, 0.11855711219782503, 0.1187735015307503, 0.11898989086367556, 0.11920628019660083, 0.1194226695295261, 0.11963905886245137, 0.11985544819537663, 0.1200718375283019, 0.12028822686122717, 0.12050461619415244, 0.12072100552707771, 0.12093739486000298, 0.12115378419292824, 0.1213701735258535, 0.12158656285877877, 0.12180295219170403, 0.1220193415246293, 0.12223573085755457, 0.12245212019047984, 0.1226685095234051, 0.12288489885633037, 0.12310128818925564, 0.12331767752218091, 0.12353406685510618, 0.12375045618803145, 0.1239668455209567, 0.12418323485388197, 0.12439962418680724, 0.1246160135197325, 0.12483240285265777, 0.12504879218558304, 0.1252651815185083, 0.12548157085143358, 0.12569796018435883, 0.1259143495172841, 0.12613073885020937, 0.12634712818313465, 0.1265635175160599, 0.12677990684898519, 0.12699629618191044, 0.12721268551483572, 0.12742907484776098, 0.12764546418068623, 0.1278618535136115, 0.12807824284653677, 0.12829463217946205, 0.1285110215123873, 0.12872741084531258, 0.12894380017823784, 0.12916018951116312, 0.12937657884408837, 0.12959296817701366, 0.1298093575099389, 0.1300257468428642, 0.13024213617578945, 0.13045852550871473, 0.13067491484163998, 0.13089130417456524, 0.13110769350749052, 0.13132408284041577, 0.13154047217334106, 0.1317568615062663, 0.1319732508391916, 0.13218964017211685, 0.13240602950504213, 0.13262241883796738, 0.13283880817089266, 0.13305519750381792, 0.13327158683674317, 0.13348797616966845, 0.1337043655025937, 0.133920754835519, 0.13413714416844424, 0.13435353350136953, 0.13456992283429478, 0.13478631216722006, 0.13500270150014532, 0.1352190908330706, 0.13543548016599585, 0.1356518694989211, 0.1358682588318464, 0.13608464816477164, 0.13630103749769693, 0.13651742683062218, 0.13673381616354746, 0.13695020549647272, 0.137166594829398, 0.13738298416232325, 0.13759937349524853, 0.1378157628281738, 0.13803215216109907, 0.13824854149402432, 0.13846493082694958, 0.13868132015987486, 0.13889770949280011, 0.1391140988257254, 0.13933048815865065, 0.13954687749157593, 0.1397632668245012, 0.13997965615742647, 0.14019604549035172, 0.140412434823277, 0.14062882415620226, 0.14084521348912754, 0.1410616028220528, 0.14127799215497805, 0.14149438148790333, 0.1417107708208286, 0.14192716015375387, 0.14214354948667912, 0.1423599388196044, 0.14257632815252966, 0.14279271748545494, 0.1430091068183802, 0.14322549615130548, 0.14344188548423073, 0.14365827481715598, 0.14387466415008127, 0.14409105348300655, 0.1443074428159318, 0.14452383214885706, 0.14474022148178234, 0.14495661081470762, 0.14517300014763287, 0.14538938948055813, 0.1456057788134834, 0.14582216814640866, 0.14603855747933392, 0.1462549468122592, 0.14647133614518448, 0.14668772547810974, 0.146904114811035, 0.14712050414396027, 0.14733689347688556, 0.1475532828098108, 0.14776967214273606, 0.14798606147566135, 0.1482024508085866, 0.14841884014151188, 0.14863522947443714, 0.14885161880736242, 0.14906800814028767, 0.14928439747321293, 0.1495007868061382, 0.1497171761390635, 0.14993356547198874, 0.150149954804914, 0.15036634413783928, 0.15058273347076453, 0.15079912280368982, 0.15101551213661507, 0.15123190146954035, 0.1514482908024656, 0.15166468013539086, 0.15188106946831614, 0.15209745880124143, 0.15231384813416668, 0.15253023746709193, 0.15274662680001722, 0.15296301613294247, 0.15317940546586775, 0.153395794798793, 0.1536121841317183, 0.15382857346464354, 0.1540449627975688, 0.15426135213049408, 0.15447774146341936, 0.15469413079634461, 0.15491052012926987, 0.15512690946219515, 0.15534329879512043, 0.1555596881280457, 0.15577607746097094, 0.15599246679389622, 0.15620885612682148, 0.15642524545974673, 0.156641634792672, 0.1568580241255973, 0.15707441345852255, 0.1572908027914478, 0.15750719212437309, 0.15772358145729837, 0.15793997079022362, 0.15815636012314888, 0.15837274945607416, 0.1585891387889994, 0.1588055281219247, 0.15902191745484995, 0.15923830678777523, 0.15945469612070048, 0.15967108545362574, 0.15988747478655102, 0.1601038641194763, 0.16032025345240156, 0.1605366427853268, 0.1607530321182521, 0.16096942145117735, 0.16118581078410263, 0.16140220011702788, 0.16161858944995317, 0.16183497878287842, 0.16205136811580367, 0.16226775744872896, 0.16248414678165424, 0.1627005361145795, 0.16291692544750475, 0.16313331478043003, 0.16334970411335528, 0.16356609344628056, 0.16378248277920582, 0.1639988721121311, 0.16421526144505635, 0.1644316507779816, 0.1646480401109069, 0.16486442944383217, 0.16508081877675743, 0.16529720810968268, 0.16551359744260796, 0.16572998677553324, 0.1659463761084585, 0.16616276544138375, 0.16637915477430903, 0.1665955441072343, 0.16681193344015954, 0.16702832277308483, 0.1672447121060101, 0.16746110143893536, 0.16767749077186062, 0.1678938801047859, 0.16811026943771118, 0.16832665877063643, 0.1685430481035617, 0.16875943743648697, 0.16897582676941222, 0.1691922161023375, 0.16940860543526276, 0.16962499476818804, 0.1698413841011133, 0.17005777343403855, 0.17027416276696383, 0.17049055209988911, 0.17070694143281437, 0.17092333076573962, 0.1711397200986649, 0.17135610943159016, 0.17157249876451544, 0.1717888880974407, 0.17200527743036598, 0.17222166676329123, 0.17243805609621649, 0.17265444542914177, 0.17287083476206705, 0.1730872240949923, 0.17330361342791756, 0.17352000276084284, 0.1737363920937681, 0.17395278142669338, 0.17416917075961863, 0.1743855600925439, 0.17460194942546917, 0.17481833875839445, 0.1750347280913197, 0.17525111742424498, 0.17546750675717024, 0.1756838960900955, 0.17590028542302077, 0.17611667475594606, 0.17633306408887128, 0.17654945342179656, 0.17676584275472185, 0.1769822320876471, 0.17719862142057236, 0.17741501075349764, 0.17763140008642292, 0.17784778941934817, 0.17806417875227343, 0.1782805680851987, 0.17849695741812396, 0.17871334675104925, 0.1789297360839745, 0.17914612541689978, 0.17936251474982504, 0.17957890408275032, 0.17979529341567557, 0.18001168274860085, 0.1802280720815261, 0.1804444614144514, 0.18066085074737664, 0.18087724008030193, 0.18109362941322718, 0.18131001874615243, 0.18152640807907772, 0.181742797412003, 0.18195918674492823, 0.1821755760778535, 0.1823919654107788, 0.18260835474370404, 0.1828247440766293, 0.18304113340955458, 0.18325752274247986, 0.18347391207540512, 0.18369030140833037, 0.18390669074125565, 0.1841230800741809, 0.1843394694071062, 0.18455585874003144, 0.18477224807295672, 0.18498863740588198, 0.18520502673880726, 0.18542141607173251, 0.1856378054046578, 0.18585419473758305, 0.1860705840705083, 0.1862869734034336, 0.18650336273635887, 0.1867197520692841, 0.18693614140220938, 0.18715253073513466, 0.18736892006805994, 0.18758530940098517, 0.18780169873391045, 0.18801808806683573, 0.18823447739976099, 0.18845086673268624, 0.18866725606561152, 0.1888836453985368, 0.18910003473146206, 0.1893164240643873, 0.1895328133973126, 0.18974920273023785, 0.18996559206316313, 0.19018198139608838, 0.19039837072901367, 0.19061476006193892, 0.19083114939486417, 0.19104753872778946, 0.19126392806071474, 0.19148031739364, 0.19169670672656525, 0.19191309605949053, 0.1921294853924158, 0.19234587472534104, 0.19256226405826632, 0.1927786533911916, 0.19299504272411686, 0.1932114320570421, 0.1934278213899674, 0.19364421072289267, 0.19386060005581793, 0.19407698938874318, 0.19429337872166846, 0.19450976805459375, 0.194726157387519, 0.19494254672044425, 0.19515893605336954, 0.1953753253862948, 0.19559171471922007, 0.19580810405214533, 0.1960244933850706, 0.19624088271799586, 0.19645727205092112, 0.1966736613838464, 0.19689005071677168, 0.1971064400496969, 0.1973228293826222, 0.19753921871554747, 0.19775560804847273, 0.19797199738139798, 0.19818838671432326, 0.19840477604724854, 0.1986211653801738, 0.19883755471309905, 0.19905394404602433, 0.19927033337894962, 0.19948672271187487, 0.19970311204480012, 0.1999195013777254, 0.2001358907106507, 0.20035228004357594, 0.2005686693765012, 0.20078505870942648, 0.20100144804235173, 0.20121783737527701, 0.20143422670820227, 0.20165061604112755, 0.2018670053740528, 0.20208339470697806, 0.20229978403990334, 0.20251617337282862, 0.20273256270575385, 0.20294895203867913, 0.2031653413716044, 0.20338173070452967, 0.20359812003745492, 0.2038145093703802, 0.20403089870330549, 0.20424728803623074, 0.204463677369156, 0.20468006670208128, 0.20489645603500656, 0.2051128453679318, 0.20532923470085707, 0.20554562403378235, 0.20576201336670763, 0.20597840269963288, 0.20619479203255814, 0.20641118136548342, 0.20662757069840867, 0.20684396003133393, 0.2070603493642592, 0.2072767386971845, 0.20749312803010972, 0.207709517363035, 0.20792590669596028, 0.20814229602888557, 0.2083586853618108, 0.20857507469473607, 0.20879146402766136, 0.2090078533605866, 0.20922424269351186, 0.20944063202643715, 0.20965702135936243, 0.20987341069228768, 0.21008980002521294, 0.21030618935813822, 0.2105225786910635, 0.21073896802398875, 0.210955357356914, 0.2111717466898393, 0.21138813602276454, 0.2116045253556898, 0.21182091468861508, 0.21203730402154036, 0.21225369335446562, 0.21247008268739087, 0.21268647202031615, 0.21290286135324143, 0.21311925068616666, 0.21333564001909194, 0.21355202935201723, 0.21376841868494248, 0.21398480801786773, 0.21420119735079302, 0.2144175866837183, 0.21463397601664355, 0.2148503653495688, 0.2150667546824941, 0.21528314401541937, 0.21549953334834462, 0.21571592268126988, 0.21593231201419516, 0.21614870134712044, 0.2163650906800457, 0.21658148001297095, 0.21679786934589623, 0.2170142586788215, 0.21723064801174674, 0.21744703734467202])
               .range(['#fee5d9ff', '#fee5d9ff', '#fee5d8ff', '#fee4d8ff', '#fee4d8ff', '#fee4d7ff', '#fee3d7ff', '#fee3d6ff', '#fee3d6ff', '#fee2d5ff', '#fee2d5ff', '#fee2d5ff', '#fee1d4ff', '#fee1d4ff', '#fee1d3ff', '#fee0d3ff', '#fee0d2ff', '#fee0d2ff', '#fedfd2ff', '#fedfd1ff', '#fedfd1ff', '#feded0ff', '#feded0ff', '#fedecfff', '#feddcfff', '#feddceff', '#feddceff', '#fedcceff', '#fedccdff', '#fedccdff', '#fedbccff', '#fedbccff', '#fedbcbff', '#fedacbff', '#fedacbff', '#fedacaff', '#fed9caff', '#fed9c9ff', '#fed9c9ff', '#fed8c8ff', '#fed8c8ff', '#fed8c8ff', '#fed7c7ff', '#fed7c7ff', '#fed7c6ff', '#fed6c6ff', '#fed6c5ff', '#fed6c5ff', '#fed5c4ff', '#fed5c4ff', '#fed5c4ff', '#fed4c3ff', '#fed4c3ff', '#fed4c2ff', '#fed3c2ff', '#fed3c1ff', '#fed3c1ff', '#fed2c1ff', '#fed2c0ff', '#fed2c0ff', '#fed1bfff', '#fed1bfff', '#fed1beff', '#fed0beff', '#fed0beff', '#fed0bdff', '#fecfbdff', '#fecfbcff', '#fecfbcff', '#fecebbff', '#fecebbff', '#fecebaff', '#fecdbaff', '#fecdbaff', '#fecdb9ff', '#fecdb9ff', '#feccb8ff', '#feccb8ff', '#feccb7ff', '#fecbb7ff', '#fecbb7ff', '#fecbb6ff', '#fecab6ff', '#fdcab5ff', '#fdcab5ff', '#fdc9b4ff', '#fdc9b4ff', '#fdc9b4ff', '#fdc8b3ff', '#fdc8b3ff', '#fdc8b2ff', '#fdc7b2ff', '#fdc7b1ff', '#fdc7b1ff', '#fdc6b1ff', '#fdc6b0ff', '#fdc6b0ff', '#fdc5afff', '#fdc5afff', '#fdc5aeff', '#fdc4aeff', '#fdc4adff', '#fdc4adff', '#fdc3adff', '#fdc3acff', '#fdc3acff', '#fdc2abff', '#fdc2abff', '#fdc2aaff', '#fdc1aaff', '#fdc1aaff', '#fdc1a9ff', '#fdc0a9ff', '#fdc0a8ff', '#fdc0a8ff', '#fdbfa7ff', '#fdbfa7ff', '#fdbfa7ff', '#fdbea6ff', '#fdbea6ff', '#fdbea5ff', '#fdbda5ff', '#fdbda4ff', '#fdbda4ff', '#fdbca3ff', '#fdbca3ff', '#fdbca3ff', '#fdbba2ff', '#fdbba2ff', '#fdbba1ff', '#fdbaa1ff', '#fdbaa0ff', '#fdbaa0ff', '#fdb9a0ff', '#fdb99fff', '#fdb99fff', '#fdb89eff', '#fdb89eff', '#fdb89dff', '#fdb79dff', '#fdb79dff', '#fdb79cff', '#fdb69cff', '#fdb69bff', '#fdb69bff', '#fdb59aff', '#fdb59aff', '#fdb599ff', '#fdb499ff', '#fdb499ff', '#fdb498ff', '#fdb398ff', '#fdb397ff', '#fdb397ff', '#fdb296ff', '#fdb296ff', '#fdb296ff', '#fdb195ff', '#fdb195ff', '#fdb194ff', '#fdb094ff', '#fdb093ff', '#fdb093ff', '#fdaf93ff', '#fdaf92ff', '#fdaf92ff', '#fcae91ff', '#fcae91ff', '#fcad90ff', '#fcad90ff', '#fcad8fff', '#fcac8fff', '#fcac8fff', '#fcab8eff', '#fcab8eff', '#fcab8dff', '#fcaa8dff', '#fcaa8cff', '#fca98cff', '#fca98cff', '#fca98bff', '#fca88bff', '#fca88aff', '#fca78aff', '#fca789ff', '#fca789ff', '#fca689ff', '#fca688ff', '#fca588ff', '#fca587ff', '#fca487ff', '#fca486ff', '#fca486ff', '#fca386ff', '#fca385ff', '#fca285ff', '#fca284ff', '#fca284ff', '#fca183ff', '#fca183ff', '#fca083ff', '#fca082ff', '#fca082ff', '#fc9f81ff', '#fc9f81ff', '#fc9e80ff', '#fc9e80ff', '#fc9d80ff', '#fc9d7fff', '#fc9d7fff', '#fc9c7eff', '#fc9c7eff', '#fc9b7dff', '#fc9b7dff', '#fc9b7dff', '#fc9a7cff', '#fc9a7cff', '#fc997bff', '#fc997bff', '#fc997aff', '#fc987aff', '#fc987aff', '#fc9779ff', '#fc9779ff', '#fc9778ff', '#fc9678ff', '#fc9677ff', '#fc9577ff', '#fc9577ff', '#fc9476ff', '#fc9476ff', '#fc9475ff', '#fc9375ff', '#fc9375ff', '#fc9274ff', '#fc9274ff', '#fc9273ff', '#fc9173ff', '#fc9172ff', '#fc9072ff', '#fc9072ff', '#fc9071ff', '#fc8f71ff', '#fc8f70ff', '#fc8e70ff', '#fc8e6fff', '#fc8d6fff', '#fc8d6fff', '#fc8d6eff', '#fc8c6eff', '#fc8c6dff', '#fc8b6dff', '#fc8b6cff', '#fc8b6cff', '#fc8a6cff', '#fc8a6bff', '#fc896bff', '#fc896aff', '#fc896aff', '#fc8869ff', '#fc8869ff', '#fc8769ff', '#fc8768ff', '#fc8768ff', '#fc8667ff', '#fc8667ff', '#fc8566ff', '#fc8566ff', '#fc8466ff', '#fc8465ff', '#fc8465ff', '#fc8364ff', '#fc8364ff', '#fc8263ff', '#fc8263ff', '#fc8263ff', '#fc8162ff', '#fc8162ff', '#fc8061ff', '#fc8061ff', '#fc8060ff', '#fc7f60ff', '#fc7f60ff', '#fc7e5fff', '#fc7e5fff', '#fc7d5eff', '#fc7d5eff', '#fc7d5dff', '#fc7c5dff', '#fc7c5dff', '#fc7b5cff', '#fc7b5cff', '#fc7b5bff', '#fc7a5bff', '#fc7a5aff', '#fc795aff', '#fc795aff', '#fc7959ff', '#fc7859ff', '#fc7858ff', '#fc7758ff', '#fc7757ff', '#fc7757ff', '#fc7657ff', '#fc7656ff', '#fc7556ff', '#fc7555ff', '#fc7455ff', '#fc7454ff', '#fc7454ff', '#fc7354ff', '#fc7353ff', '#fc7253ff', '#fc7252ff', '#fc7252ff', '#fc7151ff', '#fc7151ff', '#fc7051ff', '#fc7050ff', '#fc7050ff', '#fc6f4fff', '#fc6f4fff', '#fc6e4eff', '#fc6e4eff', '#fc6d4eff', '#fc6d4dff', '#fc6d4dff', '#fc6c4cff', '#fc6c4cff', '#fc6b4bff', '#fc6b4bff', '#fb6b4bff', '#fb6a4aff', '#fb6a4aff', '#fb6949ff', '#fb6949ff', '#fb6849ff', '#fa6849ff', '#fa6748ff', '#fa6748ff', '#f96648ff', '#f96648ff', '#f96547ff', '#f86547ff', '#f86447ff', '#f86446ff', '#f86346ff', '#f76346ff', '#f76246ff', '#f76245ff', '#f66145ff', '#f66145ff', '#f66045ff', '#f66044ff', '#f55f44ff', '#f55f44ff', '#f55e43ff', '#f45e43ff', '#f45d43ff', '#f45d43ff', '#f45c42ff', '#f35c42ff', '#f35b42ff', '#f35b42ff', '#f25a41ff', '#f25a41ff', '#f25941ff', '#f25940ff', '#f15840ff', '#f15840ff', '#f15740ff', '#f0573fff', '#f0563fff', '#f0563fff', '#f0553fff', '#ef553eff', '#ef543eff', '#ef543eff', '#ee533dff', '#ee533dff', '#ee523dff', '#ed523dff', '#ed513cff', '#ed513cff', '#ed513cff', '#ec503cff', '#ec503bff', '#ec4f3bff', '#eb4f3bff', '#eb4e3aff', '#eb4e3aff', '#eb4d3aff', '#ea4d3aff', '#ea4c39ff', '#ea4c39ff', '#e94b39ff', '#e94b39ff', '#e94a38ff', '#e94a38ff', '#e84938ff', '#e84938ff', '#e84837ff', '#e74837ff', '#e74737ff', '#e74736ff', '#e74636ff', '#e64636ff', '#e64536ff', '#e64535ff', '#e54435ff', '#e54435ff', '#e54335ff', '#e54334ff', '#e44234ff', '#e44234ff', '#e44133ff', '#e34133ff', '#e34033ff', '#e34033ff', '#e23f32ff', '#e23f32ff', '#e23e32ff', '#e23e32ff', '#e13d31ff', '#e13d31ff', '#e13c31ff', '#e03c30ff', '#e03b30ff', '#e03b30ff', '#e03a30ff', '#df3a2fff', '#df392fff', '#df392fff', '#de382fff', '#de382eff', '#de372eff', '#de372eff', '#dd362dff', '#dd362dff', '#dd352dff', '#dc352dff', '#dc342cff', '#dc342cff', '#dc332cff', '#db332cff', '#db322bff', '#db322bff', '#da312bff', '#da312aff', '#da302aff', '#d9302aff', '#d92f2aff', '#d92f29ff', '#d92e29ff', '#d82e29ff', '#d82d29ff', '#d82d28ff', '#d72c28ff', '#d72c28ff', '#d72b27ff', '#d72b27ff', '#d62a27ff', '#d62a27ff', '#d62926ff', '#d52926ff', '#d52826ff', '#d52826ff', '#d52725ff', '#d42725ff', '#d42625ff', '#d42624ff', '#d32524ff', '#d32524ff', '#d32424ff', '#d32423ff', '#d22323ff', '#d22323ff', '#d22223ff', '#d12222ff', '#d12122ff', '#d12122ff', '#d12122ff', '#d02021ff', '#d02021ff', '#d01f21ff', '#cf1f20ff', '#cf1e20ff', '#cf1e20ff', '#ce1d20ff', '#ce1d1fff', '#ce1c1fff', '#ce1c1fff', '#cd1b1fff', '#cd1b1eff', '#cd1a1eff', '#cc1a1eff', '#cc191dff', '#cc191dff', '#cc181dff', '#cb181dff']);
     
 
-    color_map_030b32313cf959e5a50a8d12e566a5ec.x = d3.scale.linear()
+    color_map_10c933422b1050b3196b24fcf15b02ed.x = d3.scale.linear()
               .domain([0.10946876021496382, 0.21744703734467202])
               .range([0, 450 - 50]);
 
-    color_map_030b32313cf959e5a50a8d12e566a5ec.legend = L.control({position: 'topright'});
-    color_map_030b32313cf959e5a50a8d12e566a5ec.legend.onAdd = function (map) {var div = L.DomUtil.create('div', 'legend'); return div};
-    color_map_030b32313cf959e5a50a8d12e566a5ec.legend.addTo(map_762a44262971de8d6460c8b6c50740d1);
+    color_map_10c933422b1050b3196b24fcf15b02ed.legend = L.control({position: 'topright'});
+    color_map_10c933422b1050b3196b24fcf15b02ed.legend.onAdd = function (map) {var div = L.DomUtil.create('div', 'legend'); return div};
+    color_map_10c933422b1050b3196b24fcf15b02ed.legend.addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
 
-    color_map_030b32313cf959e5a50a8d12e566a5ec.xAxis = d3.svg.axis()
-        .scale(color_map_030b32313cf959e5a50a8d12e566a5ec.x)
+    color_map_10c933422b1050b3196b24fcf15b02ed.xAxis = d3.svg.axis()
+        .scale(color_map_10c933422b1050b3196b24fcf15b02ed.x)
         .orient("top")
         .tickSize(1)
         .tickValues([0.10946876021496382, 0.1454615192581999, 0.18145427830143596, 0.21744703734467202]);
 
-    color_map_030b32313cf959e5a50a8d12e566a5ec.svg = d3.select(".legend.leaflet-control").append("svg")
+    color_map_10c933422b1050b3196b24fcf15b02ed.svg = d3.select(".legend.leaflet-control").append("svg")
         .attr("id", 'legend')
         .attr("width", 450)
         .attr("height", 40);
 
-    color_map_030b32313cf959e5a50a8d12e566a5ec.g = color_map_030b32313cf959e5a50a8d12e566a5ec.svg.append("g")
+    color_map_10c933422b1050b3196b24fcf15b02ed.g = color_map_10c933422b1050b3196b24fcf15b02ed.svg.append("g")
         .attr("class", "key")
         .attr("fill", "black")
         .attr("transform", "translate(25,16)");
 
-    color_map_030b32313cf959e5a50a8d12e566a5ec.g.selectAll("rect")
-        .data(color_map_030b32313cf959e5a50a8d12e566a5ec.color.range().map(function(d, i) {
+    color_map_10c933422b1050b3196b24fcf15b02ed.g.selectAll("rect")
+        .data(color_map_10c933422b1050b3196b24fcf15b02ed.color.range().map(function(d, i) {
           return {
-            x0: i ? color_map_030b32313cf959e5a50a8d12e566a5ec.x(color_map_030b32313cf959e5a50a8d12e566a5ec.color.domain()[i - 1]) : color_map_030b32313cf959e5a50a8d12e566a5ec.x.range()[0],
-            x1: i < color_map_030b32313cf959e5a50a8d12e566a5ec.color.domain().length ? color_map_030b32313cf959e5a50a8d12e566a5ec.x(color_map_030b32313cf959e5a50a8d12e566a5ec.color.domain()[i]) : color_map_030b32313cf959e5a50a8d12e566a5ec.x.range()[1],
+            x0: i ? color_map_10c933422b1050b3196b24fcf15b02ed.x(color_map_10c933422b1050b3196b24fcf15b02ed.color.domain()[i - 1]) : color_map_10c933422b1050b3196b24fcf15b02ed.x.range()[0],
+            x1: i < color_map_10c933422b1050b3196b24fcf15b02ed.color.domain().length ? color_map_10c933422b1050b3196b24fcf15b02ed.x(color_map_10c933422b1050b3196b24fcf15b02ed.color.domain()[i]) : color_map_10c933422b1050b3196b24fcf15b02ed.x.range()[1],
             z: d
           };
         }))
@@ -349,927 +349,927 @@
         .attr("width", function(d) { return d.x1 - d.x0; })
         .style("fill", function(d) { return d.z; });
 
-    color_map_030b32313cf959e5a50a8d12e566a5ec.g.call(color_map_030b32313cf959e5a50a8d12e566a5ec.xAxis).append("text")
+    color_map_10c933422b1050b3196b24fcf15b02ed.g.call(color_map_10c933422b1050b3196b24fcf15b02ed.xAxis).append("text")
         .attr("class", "caption")
         .attr("y", 21)
         .attr("fill", "black")
         .text("Operational priority score");
     
-            var circle_marker_64caabb8feeb0f9880b0f139e6b96fff = L.circleMarker(
+            var circle_marker_6be9bf5ecae9af544ab6cbb4c4cfbe48 = L.circleMarker(
                 [42.3197428918377, -83.0971541555232],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#cb181dff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_2755d19776dbbac65ae47b1e7956903d = L.popup({
+        var popup_dbe4a281fa37404eba2f839aeaa73133 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_6827f2ef5927b8d76d3e2b9a1f110ffc = $(`<div id="html_6827f2ef5927b8d76d3e2b9a1f110ffc" style="width: 100.0%; height: 100.0%;">Focus Rank: 1<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: W Vernor Hwy & McKinstry St<br>Incidents: 278<br>Dominant Crime: FRAUD (128)<br>Dominant Share: 46.0%<br>Mean Spike Z: 0.45<br>Priority Score: 0.217</div>`)[0];
-                popup_2755d19776dbbac65ae47b1e7956903d.setContent(html_6827f2ef5927b8d76d3e2b9a1f110ffc);
+                var html_273bde08a1c084a92492fdee2396c64a = $(`<div id="html_273bde08a1c084a92492fdee2396c64a" style="width: 100.0%; height: 100.0%;">Focus Rank: 1<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: W Vernor Hwy & McKinstry St<br>Incidents: 278<br>Dominant Crime: FRAUD (128)<br>Dominant Share: 46.0%<br>Mean Spike Z: 0.45<br>Priority Score: 0.217</div>`)[0];
+                popup_dbe4a281fa37404eba2f839aeaa73133.setContent(html_273bde08a1c084a92492fdee2396c64a);
             
         
 
-        circle_marker_64caabb8feeb0f9880b0f139e6b96fff.bindPopup(popup_2755d19776dbbac65ae47b1e7956903d)
+        circle_marker_6be9bf5ecae9af544ab6cbb4c4cfbe48.bindPopup(popup_dbe4a281fa37404eba2f839aeaa73133)
         ;
 
         
     
     
-            var circle_marker_8300edb6770323b7100532ebc5cef592 = L.circleMarker(
+            var circle_marker_6c7a931cd56ae84ea677926d47cd72d2 = L.circleMarker(
                 [42.3145125129767, -83.1256540155737],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e84938ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_309dddec387d102085e7bf3bcdb63af5 = L.popup({
+        var popup_108228a2b62c65fc9834ef5e1e89fad5 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_3ab5e722a40417ead80cebbfad221fdd = $(`<div id="html_3ab5e722a40417ead80cebbfad221fdd" style="width: 100.0%; height: 100.0%;">Focus Rank: 2<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: Pitt St & Central St<br>Incidents: 250<br>Dominant Crime: ASSAULT (79)<br>Dominant Share: 31.6%<br>Mean Spike Z: 0.41<br>Priority Score: 0.196</div>`)[0];
-                popup_309dddec387d102085e7bf3bcdb63af5.setContent(html_3ab5e722a40417ead80cebbfad221fdd);
+                var html_8ca979bf8e5d257658b714b55099c655 = $(`<div id="html_8ca979bf8e5d257658b714b55099c655" style="width: 100.0%; height: 100.0%;">Focus Rank: 2<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: Pitt St & Central St<br>Incidents: 250<br>Dominant Crime: ASSAULT (79)<br>Dominant Share: 31.6%<br>Mean Spike Z: 0.41<br>Priority Score: 0.196</div>`)[0];
+                popup_108228a2b62c65fc9834ef5e1e89fad5.setContent(html_8ca979bf8e5d257658b714b55099c655);
             
         
 
-        circle_marker_8300edb6770323b7100532ebc5cef592.bindPopup(popup_309dddec387d102085e7bf3bcdb63af5)
+        circle_marker_6c7a931cd56ae84ea677926d47cd72d2.bindPopup(popup_108228a2b62c65fc9834ef5e1e89fad5)
         ;
 
         
     
     
-            var circle_marker_88e5cf7aae4809ef7520a1686c0b650e = L.circleMarker(
+            var circle_marker_e8de7eaa1755bdf603457d681e694966 = L.circleMarker(
                 [42.33114958169256, -83.128868493979],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fb6949ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_0508b737d1a897d0f910019cfbdf8aaa = L.popup({
+        var popup_e7713b3916c22ef3f5f82ea4735bb79c = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_9741774ac6c1226d158e7ecb0f76eab7 = $(`<div id="html_9741774ac6c1226d158e7ecb0f76eab7" style="width: 100.0%; height: 100.0%;">Focus Rank: 3<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Braden St & Michigan Ave<br>Incidents: 236<br>Dominant Crime: FRAUD (89)<br>Dominant Share: 37.7%<br>Mean Spike Z: 0.35<br>Priority Score: 0.182</div>`)[0];
-                popup_0508b737d1a897d0f910019cfbdf8aaa.setContent(html_9741774ac6c1226d158e7ecb0f76eab7);
+                var html_a2df81e0b00ee0cec9bc880aba229c87 = $(`<div id="html_a2df81e0b00ee0cec9bc880aba229c87" style="width: 100.0%; height: 100.0%;">Focus Rank: 3<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Braden St & Michigan Ave<br>Incidents: 236<br>Dominant Crime: FRAUD (89)<br>Dominant Share: 37.7%<br>Mean Spike Z: 0.35<br>Priority Score: 0.182</div>`)[0];
+                popup_e7713b3916c22ef3f5f82ea4735bb79c.setContent(html_a2df81e0b00ee0cec9bc880aba229c87);
             
         
 
-        circle_marker_88e5cf7aae4809ef7520a1686c0b650e.bindPopup(popup_0508b737d1a897d0f910019cfbdf8aaa)
+        circle_marker_e8de7eaa1755bdf603457d681e694966.bindPopup(popup_e7713b3916c22ef3f5f82ea4735bb79c)
         ;
 
         
     
     
-            var circle_marker_050bfb6967ce921ee8b8f67c70a008db = L.circleMarker(
+            var circle_marker_e0b0e2f74b8316c8cb5d5ea75f0f536f = L.circleMarker(
                 [42.3210063703466, -83.0921229870044],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8061ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_15a9e37625efaa6fd978f24a139969fc = L.popup({
+        var popup_f24efd5f1b13c5968fefc9bf2ca5dda7 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_5afb78d5663e3de754fc2da185a16a56 = $(`<div id="html_5afb78d5663e3de754fc2da185a16a56" style="width: 100.0%; height: 100.0%;">Focus Rank: 4<br>Precinct: 04<br>Neighborhood: Hubbard Farms<br>Nearest Intersection: Page & Palms St<br>Incidents: 172<br>Dominant Crime: ASSAULT (57)<br>Dominant Share: 33.1%<br>Mean Spike Z: 0.73<br>Priority Score: 0.170</div>`)[0];
-                popup_15a9e37625efaa6fd978f24a139969fc.setContent(html_5afb78d5663e3de754fc2da185a16a56);
+                var html_121fe1d6beea5bb8822e42e73b298ef4 = $(`<div id="html_121fe1d6beea5bb8822e42e73b298ef4" style="width: 100.0%; height: 100.0%;">Focus Rank: 4<br>Precinct: 04<br>Neighborhood: Hubbard Farms<br>Nearest Intersection: Page & Palms St<br>Incidents: 172<br>Dominant Crime: ASSAULT (57)<br>Dominant Share: 33.1%<br>Mean Spike Z: 0.73<br>Priority Score: 0.170</div>`)[0];
+                popup_f24efd5f1b13c5968fefc9bf2ca5dda7.setContent(html_121fe1d6beea5bb8822e42e73b298ef4);
             
         
 
-        circle_marker_050bfb6967ce921ee8b8f67c70a008db.bindPopup(popup_15a9e37625efaa6fd978f24a139969fc)
+        circle_marker_e0b0e2f74b8316c8cb5d5ea75f0f536f.bindPopup(popup_f24efd5f1b13c5968fefc9bf2ca5dda7)
         ;
 
         
     
     
-            var circle_marker_8f067cbc408e5e714ef4499f472f855f = L.circleMarker(
+            var circle_marker_faf842cf22796cc47b0bbeb3a736ad95 = L.circleMarker(
                 [42.322366343455, -83.089237255484],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8364ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_e08ac898ae589ae2e569f2164184885e = L.popup({
+        var popup_790dda4b6700d63e5297b1423375b7f6 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_fba9e06464295142cfeee2dda083472e = $(`<div id="html_fba9e06464295142cfeee2dda083472e" style="width: 100.0%; height: 100.0%;">Focus Rank: 5<br>Precinct: 04<br>Neighborhood: Hubbard Farms<br>Nearest Intersection: W Vernor Hwy & W Grand Blvd<br>Incidents: 179<br>Dominant Crime: ASSAULT (37)<br>Dominant Share: 20.7%<br>Mean Spike Z: 0.66<br>Priority Score: 0.168</div>`)[0];
-                popup_e08ac898ae589ae2e569f2164184885e.setContent(html_fba9e06464295142cfeee2dda083472e);
+                var html_bc4288139e341c3f65feddb806dd96e9 = $(`<div id="html_bc4288139e341c3f65feddb806dd96e9" style="width: 100.0%; height: 100.0%;">Focus Rank: 5<br>Precinct: 04<br>Neighborhood: Hubbard Farms<br>Nearest Intersection: W Vernor Hwy & W Grand Blvd<br>Incidents: 179<br>Dominant Crime: ASSAULT (37)<br>Dominant Share: 20.7%<br>Mean Spike Z: 0.66<br>Priority Score: 0.168</div>`)[0];
+                popup_790dda4b6700d63e5297b1423375b7f6.setContent(html_bc4288139e341c3f65feddb806dd96e9);
             
         
 
-        circle_marker_8f067cbc408e5e714ef4499f472f855f.bindPopup(popup_e08ac898ae589ae2e569f2164184885e)
+        circle_marker_faf842cf22796cc47b0bbeb3a736ad95.bindPopup(popup_790dda4b6700d63e5297b1423375b7f6)
         ;
 
         
     
     
-            var circle_marker_37241e8bec8376242c1d9ffc3ad7873e = L.circleMarker(
+            var circle_marker_d38ef8d65ca7831bc9871d8dfc75c8e3 = L.circleMarker(
                 [42.316233043075, -83.0843075629581],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8465ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_ef5a5b38e1d0603570a1f73d27cd14a9 = L.popup({
+        var popup_ffcefae9c897d07c344e27d2f3a73bd4 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_48c6dd65e6ca3b6563ece50feaf037b9 = $(`<div id="html_48c6dd65e6ca3b6563ece50feaf037b9" style="width: 100.0%; height: 100.0%;">Focus Rank: 6<br>Precinct: 04<br>Neighborhood: West Side Industrial<br>Nearest Intersection: W Lafayette Blvd & W Grand Blvd<br>Incidents: 120<br>Dominant Crime: ASSAULT (36)<br>Dominant Share: 30.0%<br>Mean Spike Z: 1.15<br>Priority Score: 0.168</div>`)[0];
-                popup_ef5a5b38e1d0603570a1f73d27cd14a9.setContent(html_48c6dd65e6ca3b6563ece50feaf037b9);
+                var html_e81685dafef89dff4ac6c1a63051a9fb = $(`<div id="html_e81685dafef89dff4ac6c1a63051a9fb" style="width: 100.0%; height: 100.0%;">Focus Rank: 6<br>Precinct: 04<br>Neighborhood: West Side Industrial<br>Nearest Intersection: W Lafayette Blvd & W Grand Blvd<br>Incidents: 120<br>Dominant Crime: ASSAULT (36)<br>Dominant Share: 30.0%<br>Mean Spike Z: 1.15<br>Priority Score: 0.168</div>`)[0];
+                popup_ffcefae9c897d07c344e27d2f3a73bd4.setContent(html_e81685dafef89dff4ac6c1a63051a9fb);
             
         
 
-        circle_marker_37241e8bec8376242c1d9ffc3ad7873e.bindPopup(popup_ef5a5b38e1d0603570a1f73d27cd14a9)
+        circle_marker_d38ef8d65ca7831bc9871d8dfc75c8e3.bindPopup(popup_ffcefae9c897d07c344e27d2f3a73bd4)
         ;
 
         
     
     
-            var circle_marker_2cc4b61d6bc254c8e9f84d0b0880e8c9 = L.circleMarker(
+            var circle_marker_110da198afbf63d6b16d1d8e97c5795b = L.circleMarker(
                 [42.3155392396817, -83.0907213644704],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8869ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_cbf6a6f18537c53f3ff1e15077d70774 = L.popup({
+        var popup_82a16b8cb078324db7c9c5762d14ee86 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_d39253bb3db10cc05a88ed7e405e2bb2 = $(`<div id="html_d39253bb3db10cc05a88ed7e405e2bb2" style="width: 100.0%; height: 100.0%;">Focus Rank: 7<br>Precinct: 04<br>Neighborhood: Hubbard Farms<br>Nearest Intersection: Fairbanks St & Scotten St<br>Incidents: 83<br>Dominant Crime: ASSAULT (37)<br>Dominant Share: 44.6%<br>Mean Spike Z: 1.43<br>Priority Score: 0.166</div>`)[0];
-                popup_cbf6a6f18537c53f3ff1e15077d70774.setContent(html_d39253bb3db10cc05a88ed7e405e2bb2);
+                var html_c864ae47d037549f4cc2036d29c1561b = $(`<div id="html_c864ae47d037549f4cc2036d29c1561b" style="width: 100.0%; height: 100.0%;">Focus Rank: 7<br>Precinct: 04<br>Neighborhood: Hubbard Farms<br>Nearest Intersection: Fairbanks St & Scotten St<br>Incidents: 83<br>Dominant Crime: ASSAULT (37)<br>Dominant Share: 44.6%<br>Mean Spike Z: 1.43<br>Priority Score: 0.166</div>`)[0];
+                popup_82a16b8cb078324db7c9c5762d14ee86.setContent(html_c864ae47d037549f4cc2036d29c1561b);
             
         
 
-        circle_marker_2cc4b61d6bc254c8e9f84d0b0880e8c9.bindPopup(popup_cbf6a6f18537c53f3ff1e15077d70774)
+        circle_marker_110da198afbf63d6b16d1d8e97c5795b.bindPopup(popup_82a16b8cb078324db7c9c5762d14ee86)
         ;
 
         
     
     
-            var circle_marker_e37118e5d4de57dbaf771dd4da8390fb = L.circleMarker(
+            var circle_marker_12c99abd55ec939c0ebf8d4dc8ee76b7 = L.circleMarker(
                 [42.2947017684597, -83.11583400175589],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc8f70ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_1ed4f3544562c3a08d5259efe7845be5 = L.popup({
+        var popup_abcb77cd6e03ea88d9595874009c7a10 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_8b40d2069e515ce7d903882f5e0b8342 = $(`<div id="html_8b40d2069e515ce7d903882f5e0b8342" style="width: 100.0%; height: 100.0%;">Focus Rank: 8<br>Precinct: 04<br>Neighborhood: Delray<br>Nearest Intersection: S Westend St & South St<br>Incidents: 37<br>Dominant Crime: LARCENY (9)<br>Dominant Share: 24.3%<br>Mean Spike Z: 1.77<br>Priority Score: 0.162</div>`)[0];
-                popup_1ed4f3544562c3a08d5259efe7845be5.setContent(html_8b40d2069e515ce7d903882f5e0b8342);
+                var html_bf3745e85f5481cc530a15b9b572677d = $(`<div id="html_bf3745e85f5481cc530a15b9b572677d" style="width: 100.0%; height: 100.0%;">Focus Rank: 8<br>Precinct: 04<br>Neighborhood: Delray<br>Nearest Intersection: S Westend St & South St<br>Incidents: 37<br>Dominant Crime: LARCENY (9)<br>Dominant Share: 24.3%<br>Mean Spike Z: 1.77<br>Priority Score: 0.162</div>`)[0];
+                popup_abcb77cd6e03ea88d9595874009c7a10.setContent(html_bf3745e85f5481cc530a15b9b572677d);
             
         
 
-        circle_marker_e37118e5d4de57dbaf771dd4da8390fb.bindPopup(popup_1ed4f3544562c3a08d5259efe7845be5)
+        circle_marker_12c99abd55ec939c0ebf8d4dc8ee76b7.bindPopup(popup_abcb77cd6e03ea88d9595874009c7a10)
         ;
 
         
     
     
-            var circle_marker_67a1b7f101a23603811d50ce50670b0e = L.circleMarker(
+            var circle_marker_b9d85e63b2769ab3241d5fe6db6d6b9c = L.circleMarker(
                 [42.31577959688741, -83.1068791541688],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc9778ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_d55f4a6795637f32db73d544e8fce7ba = L.popup({
+        var popup_a913d1c38ad3ec8d3415a62b9a498318 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_c41e0b0f14330d306dff85ab7352715a = $(`<div id="html_c41e0b0f14330d306dff85ab7352715a" style="width: 100.0%; height: 100.0%;">Focus Rank: 9<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: W Vernor Hwy & Military St<br>Incidents: 173<br>Dominant Crime: ASSAULT (46)<br>Dominant Share: 26.6%<br>Mean Spike Z: 0.57<br>Priority Score: 0.158</div>`)[0];
-                popup_d55f4a6795637f32db73d544e8fce7ba.setContent(html_c41e0b0f14330d306dff85ab7352715a);
+                var html_f2f9a62f135e0eddb4d59dba3eb56f25 = $(`<div id="html_f2f9a62f135e0eddb4d59dba3eb56f25" style="width: 100.0%; height: 100.0%;">Focus Rank: 9<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: W Vernor Hwy & Military St<br>Incidents: 173<br>Dominant Crime: ASSAULT (46)<br>Dominant Share: 26.6%<br>Mean Spike Z: 0.57<br>Priority Score: 0.158</div>`)[0];
+                popup_a913d1c38ad3ec8d3415a62b9a498318.setContent(html_f2f9a62f135e0eddb4d59dba3eb56f25);
             
         
 
-        circle_marker_67a1b7f101a23603811d50ce50670b0e.bindPopup(popup_d55f4a6795637f32db73d544e8fce7ba)
+        circle_marker_b9d85e63b2769ab3241d5fe6db6d6b9c.bindPopup(popup_a913d1c38ad3ec8d3415a62b9a498318)
         ;
 
         
     
     
-            var circle_marker_1873d46e6bbaa371c3bb4d89d1d5ba58 = L.circleMarker(
+            var circle_marker_baffacb4ac46f2485ab0f4998f61adbb = L.circleMarker(
                 [42.268527527068, -83.1560066412194],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc9778ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_1081467109025612ef25ac6b1a6f3b62 = L.popup({
+        var popup_abc833ab90a23c53eec8514e16949a9b = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_d83d86ade02e9467910cc8e893b824d3 = $(`<div id="html_d83d86ade02e9467910cc8e893b824d3" style="width: 100.0%; height: 100.0%;">Focus Rank: 10<br>Precinct: 04<br>Neighborhood: Boynton<br>Nearest Intersection: S Annabelle St & Omaha St<br>Incidents: 176<br>Dominant Crime: ASSAULT (45)<br>Dominant Share: 25.6%<br>Mean Spike Z: 0.55<br>Priority Score: 0.158</div>`)[0];
-                popup_1081467109025612ef25ac6b1a6f3b62.setContent(html_d83d86ade02e9467910cc8e893b824d3);
+                var html_c293425013284a4922cb1a59c99dd56d = $(`<div id="html_c293425013284a4922cb1a59c99dd56d" style="width: 100.0%; height: 100.0%;">Focus Rank: 10<br>Precinct: 04<br>Neighborhood: Boynton<br>Nearest Intersection: S Annabelle St & Omaha St<br>Incidents: 176<br>Dominant Crime: ASSAULT (45)<br>Dominant Share: 25.6%<br>Mean Spike Z: 0.55<br>Priority Score: 0.158</div>`)[0];
+                popup_abc833ab90a23c53eec8514e16949a9b.setContent(html_c293425013284a4922cb1a59c99dd56d);
             
         
 
-        circle_marker_1873d46e6bbaa371c3bb4d89d1d5ba58.bindPopup(popup_1081467109025612ef25ac6b1a6f3b62)
+        circle_marker_baffacb4ac46f2485ab0f4998f61adbb.bindPopup(popup_abc833ab90a23c53eec8514e16949a9b)
         ;
 
         
     
     
-            var circle_marker_e77c1e84a4af18dce5173bd1aef6c0b5 = L.circleMarker(
+            var circle_marker_06bcac30cb5af3f9ebc124ed2eba557b = L.circleMarker(
                 [42.3311311671483, -83.1203279454989],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc997bff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_6861637ae0d98c209fa5bf39c1a1c53a = L.popup({
+        var popup_916dc7e3e59810d57c7f07b75a65a630 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_849897bad93b6f3129ccdcd2a1d0ef55 = $(`<div id="html_849897bad93b6f3129ccdcd2a1d0ef55" style="width: 100.0%; height: 100.0%;">Focus Rank: 11<br>Precinct: 04<br>Neighborhood: Chadsey Condon<br>Nearest Intersection: Livernois Ave & Michigan Ave<br>Incidents: 196<br>Dominant Crime: ASSAULT (29)<br>Dominant Share: 14.8%<br>Mean Spike Z: 0.36<br>Priority Score: 0.157</div>`)[0];
-                popup_6861637ae0d98c209fa5bf39c1a1c53a.setContent(html_849897bad93b6f3129ccdcd2a1d0ef55);
+                var html_7f3e12dc9afa660d2b7820558c921bb2 = $(`<div id="html_7f3e12dc9afa660d2b7820558c921bb2" style="width: 100.0%; height: 100.0%;">Focus Rank: 11<br>Precinct: 04<br>Neighborhood: Chadsey Condon<br>Nearest Intersection: Livernois Ave & Michigan Ave<br>Incidents: 196<br>Dominant Crime: ASSAULT (29)<br>Dominant Share: 14.8%<br>Mean Spike Z: 0.36<br>Priority Score: 0.157</div>`)[0];
+                popup_916dc7e3e59810d57c7f07b75a65a630.setContent(html_7f3e12dc9afa660d2b7820558c921bb2);
             
         
 
-        circle_marker_e77c1e84a4af18dce5173bd1aef6c0b5.bindPopup(popup_6861637ae0d98c209fa5bf39c1a1c53a)
+        circle_marker_06bcac30cb5af3f9ebc124ed2eba557b.bindPopup(popup_916dc7e3e59810d57c7f07b75a65a630)
         ;
 
         
     
     
-            var circle_marker_c3ce77e741b6008b881c314b7a590197 = L.circleMarker(
+            var circle_marker_7e186b7dcebb25adce5e9638122430c3 = L.circleMarker(
                 [42.31822321969968, -83.08934453577662],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fc9e80ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_5ce1e813634614549544ef6f39c009d8 = L.popup({
+        var popup_1de2d8dae9ae8d60665964bd56de51c6 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_6b453a479273a8f98c522596d63607e6 = $(`<div id="html_6b453a479273a8f98c522596d63607e6" style="width: 100.0%; height: 100.0%;">Focus Rank: 12<br>Precinct: 04<br>Neighborhood: Hubbard Farms<br>Nearest Intersection: Hubbard St & Porter St<br>Incidents: 62<br>Dominant Crime: ASSAULT (14)<br>Dominant Share: 22.6%<br>Mean Spike Z: 1.46<br>Priority Score: 0.154</div>`)[0];
-                popup_5ce1e813634614549544ef6f39c009d8.setContent(html_6b453a479273a8f98c522596d63607e6);
+                var html_5292fa6ed22419251be902f42b69a057 = $(`<div id="html_5292fa6ed22419251be902f42b69a057" style="width: 100.0%; height: 100.0%;">Focus Rank: 12<br>Precinct: 04<br>Neighborhood: Hubbard Farms<br>Nearest Intersection: Hubbard St & Porter St<br>Incidents: 62<br>Dominant Crime: ASSAULT (14)<br>Dominant Share: 22.6%<br>Mean Spike Z: 1.46<br>Priority Score: 0.154</div>`)[0];
+                popup_1de2d8dae9ae8d60665964bd56de51c6.setContent(html_5292fa6ed22419251be902f42b69a057);
             
         
 
-        circle_marker_c3ce77e741b6008b881c314b7a590197.bindPopup(popup_5ce1e813634614549544ef6f39c009d8)
+        circle_marker_7e186b7dcebb25adce5e9638122430c3.bindPopup(popup_1de2d8dae9ae8d60665964bd56de51c6)
         ;
 
         
     
     
-            var circle_marker_2691fae1a31f11d1d146199c8f5d0919 = L.circleMarker(
+            var circle_marker_3b38a78cbcd6a45ef3b365097995e002 = L.circleMarker(
                 [42.309274552803, -83.1248015160141],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fca183ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_7124bbf4c5706856e3589e56f94e077b = L.popup({
+        var popup_4d93cd3edc9a3beb3ff7d28e775ef244 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_8ba13abbd22f111338ea41bb324ecd73 = $(`<div id="html_8ba13abbd22f111338ea41bb324ecd73" style="width: 100.0%; height: 100.0%;">Focus Rank: 13<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: Springwells St & Navy St<br>Incidents: 177<br>Dominant Crime: ASSAULT (38)<br>Dominant Share: 21.5%<br>Mean Spike Z: 0.47<br>Priority Score: 0.153</div>`)[0];
-                popup_7124bbf4c5706856e3589e56f94e077b.setContent(html_8ba13abbd22f111338ea41bb324ecd73);
+                var html_6c5a48c91c8fd213e36851b705f1f0de = $(`<div id="html_6c5a48c91c8fd213e36851b705f1f0de" style="width: 100.0%; height: 100.0%;">Focus Rank: 13<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: Springwells St & Navy St<br>Incidents: 177<br>Dominant Crime: ASSAULT (38)<br>Dominant Share: 21.5%<br>Mean Spike Z: 0.47<br>Priority Score: 0.153</div>`)[0];
+                popup_4d93cd3edc9a3beb3ff7d28e775ef244.setContent(html_6c5a48c91c8fd213e36851b705f1f0de);
             
         
 
-        circle_marker_2691fae1a31f11d1d146199c8f5d0919.bindPopup(popup_7124bbf4c5706856e3589e56f94e077b)
+        circle_marker_3b38a78cbcd6a45ef3b365097995e002.bindPopup(popup_4d93cd3edc9a3beb3ff7d28e775ef244)
         ;
 
         
     
     
-            var circle_marker_313d1e145ef8724a240d0bc8bd3ee5a6 = L.circleMarker(
+            var circle_marker_d0c23045d5c87dc066fb80f2ecaa2cb1 = L.circleMarker(
                 [42.3088770953856, -83.13351917547075],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fca183ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_11d8aa4946f122655c749f61a6f7d2d1 = L.popup({
+        var popup_9acc22eee8fb8296d35c189c9d38dcae = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_f09a45bd34ab03b8bdfbb19180d329c5 = $(`<div id="html_f09a45bd34ab03b8bdfbb19180d329c5" style="width: 100.0%; height: 100.0%;">Focus Rank: 14<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: W Vernor Hwy & Cabot St<br>Incidents: 174<br>Dominant Crime: ASSAULT (33)<br>Dominant Share: 19.0%<br>Mean Spike Z: 0.49<br>Priority Score: 0.152</div>`)[0];
-                popup_11d8aa4946f122655c749f61a6f7d2d1.setContent(html_f09a45bd34ab03b8bdfbb19180d329c5);
+                var html_abb46643ee0074df07f6f9f5fe7d607a = $(`<div id="html_abb46643ee0074df07f6f9f5fe7d607a" style="width: 100.0%; height: 100.0%;">Focus Rank: 14<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: W Vernor Hwy & Cabot St<br>Incidents: 174<br>Dominant Crime: ASSAULT (33)<br>Dominant Share: 19.0%<br>Mean Spike Z: 0.49<br>Priority Score: 0.152</div>`)[0];
+                popup_9acc22eee8fb8296d35c189c9d38dcae.setContent(html_abb46643ee0074df07f6f9f5fe7d607a);
             
         
 
-        circle_marker_313d1e145ef8724a240d0bc8bd3ee5a6.bindPopup(popup_11d8aa4946f122655c749f61a6f7d2d1)
+        circle_marker_d0c23045d5c87dc066fb80f2ecaa2cb1.bindPopup(popup_9acc22eee8fb8296d35c189c9d38dcae)
         ;
 
         
     
     
-            var circle_marker_b0327ee34a792ed34f58be236d8fe1bc = L.circleMarker(
+            var circle_marker_a3465dace363e2971f39aa3f61812354 = L.circleMarker(
                 [42.3126435881492, -83.12382368290059],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fcab8eff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_a77becd75b854fd46239f928854975c4 = L.popup({
+        var popup_e030bd35a1cbbe7e2ae3a835b55ab4dc = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_73047a6e0456254b68ead9a7f1efaf64 = $(`<div id="html_73047a6e0456254b68ead9a7f1efaf64" style="width: 100.0%; height: 100.0%;">Focus Rank: 15<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: W Vernor Hwy & Central St<br>Incidents: 169<br>Dominant Crime: ASSAULT (40)<br>Dominant Share: 23.7%<br>Mean Spike Z: 0.47<br>Priority Score: 0.147</div>`)[0];
-                popup_a77becd75b854fd46239f928854975c4.setContent(html_73047a6e0456254b68ead9a7f1efaf64);
+                var html_4dff9fb66a6914c0da3cb57f1e5edd15 = $(`<div id="html_4dff9fb66a6914c0da3cb57f1e5edd15" style="width: 100.0%; height: 100.0%;">Focus Rank: 15<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: W Vernor Hwy & Central St<br>Incidents: 169<br>Dominant Crime: ASSAULT (40)<br>Dominant Share: 23.7%<br>Mean Spike Z: 0.47<br>Priority Score: 0.147</div>`)[0];
+                popup_e030bd35a1cbbe7e2ae3a835b55ab4dc.setContent(html_4dff9fb66a6914c0da3cb57f1e5edd15);
             
         
 
-        circle_marker_b0327ee34a792ed34f58be236d8fe1bc.bindPopup(popup_a77becd75b854fd46239f928854975c4)
+        circle_marker_a3465dace363e2971f39aa3f61812354.bindPopup(popup_e030bd35a1cbbe7e2ae3a835b55ab4dc)
         ;
 
         
     
     
-            var circle_marker_87ff6104d2390e776538524aed784b1b = L.circleMarker(
+            var circle_marker_1c48da74f1c8a516a5d424b2cd937f3c = L.circleMarker(
                 [42.3115846977693, -83.1268519962079],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb195ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_3e54e8c89d02260e0c1fb3c1864a8169 = L.popup({
+        var popup_af177799891b8af1ad9e1d734f61e20a = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_e87b0bac0bf5c7d7d27bbe6f1944663e = $(`<div id="html_e87b0bac0bf5c7d7d27bbe6f1944663e" style="width: 100.0%; height: 100.0%;">Focus Rank: 16<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: W Vernor Hwy & Springwells St<br>Incidents: 180<br>Dominant Crime: FRAUD (60)<br>Dominant Share: 33.3%<br>Mean Spike Z: 0.33<br>Priority Score: 0.144</div>`)[0];
-                popup_3e54e8c89d02260e0c1fb3c1864a8169.setContent(html_e87b0bac0bf5c7d7d27bbe6f1944663e);
+                var html_e3e9449e7f22e4f2b8e305ea974c2bf8 = $(`<div id="html_e3e9449e7f22e4f2b8e305ea974c2bf8" style="width: 100.0%; height: 100.0%;">Focus Rank: 16<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: W Vernor Hwy & Springwells St<br>Incidents: 180<br>Dominant Crime: FRAUD (60)<br>Dominant Share: 33.3%<br>Mean Spike Z: 0.33<br>Priority Score: 0.144</div>`)[0];
+                popup_af177799891b8af1ad9e1d734f61e20a.setContent(html_e3e9449e7f22e4f2b8e305ea974c2bf8);
             
         
 
-        circle_marker_87ff6104d2390e776538524aed784b1b.bindPopup(popup_3e54e8c89d02260e0c1fb3c1864a8169)
+        circle_marker_1c48da74f1c8a516a5d424b2cd937f3c.bindPopup(popup_af177799891b8af1ad9e1d734f61e20a)
         ;
 
         
     
     
-            var circle_marker_ffcc06f4a22fd21d73ff9f627f253d79 = L.circleMarker(
+            var circle_marker_f7272e1fe5bee443bb4c01fa89a20557 = L.circleMarker(
                 [42.331112149675, -83.1335476802401],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb79cff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_2c6719388aab80d04a59d65547d964db = L.popup({
+        var popup_3dd21e9ff517a8ec8b88c862c4fe4676 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_39ee4a832b05c3020ff00ac45aff2d47 = $(`<div id="html_39ee4a832b05c3020ff00ac45aff2d47" style="width: 100.0%; height: 100.0%;">Focus Rank: 17<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Parkinson St & Cecil St<br>Incidents: 154<br>Dominant Crime: ASSAULT (32)<br>Dominant Share: 20.8%<br>Mean Spike Z: 0.50<br>Priority Score: 0.140</div>`)[0];
-                popup_2c6719388aab80d04a59d65547d964db.setContent(html_39ee4a832b05c3020ff00ac45aff2d47);
+                var html_fb68daf57e25c4352778eacb45daee40 = $(`<div id="html_fb68daf57e25c4352778eacb45daee40" style="width: 100.0%; height: 100.0%;">Focus Rank: 17<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Parkinson St & Cecil St<br>Incidents: 154<br>Dominant Crime: ASSAULT (32)<br>Dominant Share: 20.8%<br>Mean Spike Z: 0.50<br>Priority Score: 0.140</div>`)[0];
+                popup_3dd21e9ff517a8ec8b88c862c4fe4676.setContent(html_fb68daf57e25c4352778eacb45daee40);
             
         
 
-        circle_marker_ffcc06f4a22fd21d73ff9f627f253d79.bindPopup(popup_2c6719388aab80d04a59d65547d964db)
+        circle_marker_f7272e1fe5bee443bb4c01fa89a20557.bindPopup(popup_3dd21e9ff517a8ec8b88c862c4fe4676)
         ;
 
         
     
     
-            var circle_marker_daa5715ef23ce61f14067c6302ea639c = L.circleMarker(
+            var circle_marker_dbef908af851c639854766d217b83af3 = L.circleMarker(
                 [42.2940929640053, -83.1104082587841],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdb89eff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_119e89238f83000553e50e7223efac56 = L.popup({
+        var popup_fb82cc72c441acea64eb95f22b3d61ca = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_794e100c1cf5d5cb74eca599e778cd5c = $(`<div id="html_794e100c1cf5d5cb74eca599e778cd5c" style="width: 100.0%; height: 100.0%;">Focus Rank: 18<br>Precinct: 04<br>Neighborhood: Delray<br>Nearest Intersection: W Jefferson Ave & S Solvay St<br>Incidents: 17<br>Dominant Crime: STOLEN PROPERTY (5)<br>Dominant Share: 29.4%<br>Mean Spike Z: 1.65<br>Priority Score: 0.139</div>`)[0];
-                popup_119e89238f83000553e50e7223efac56.setContent(html_794e100c1cf5d5cb74eca599e778cd5c);
+                var html_18f056722167b5e9b0e6072380d7bb23 = $(`<div id="html_18f056722167b5e9b0e6072380d7bb23" style="width: 100.0%; height: 100.0%;">Focus Rank: 18<br>Precinct: 04<br>Neighborhood: Delray<br>Nearest Intersection: W Jefferson Ave & S Solvay St<br>Incidents: 17<br>Dominant Crime: STOLEN PROPERTY (5)<br>Dominant Share: 29.4%<br>Mean Spike Z: 1.65<br>Priority Score: 0.139</div>`)[0];
+                popup_fb82cc72c441acea64eb95f22b3d61ca.setContent(html_18f056722167b5e9b0e6072380d7bb23);
             
         
 
-        circle_marker_daa5715ef23ce61f14067c6302ea639c.bindPopup(popup_119e89238f83000553e50e7223efac56)
+        circle_marker_dbef908af851c639854766d217b83af3.bindPopup(popup_fb82cc72c441acea64eb95f22b3d61ca)
         ;
 
         
     
     
-            var circle_marker_c39437b00b3dfd749d121e8c6240a3d4 = L.circleMarker(
+            var circle_marker_ba983b23ccfcf2f672d42f79bc07e5a5 = L.circleMarker(
                 [42.3375366883562, -83.14621105679285],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdbba2ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_a5b149e5ee9ee51c93643b2b61984c1a = L.popup({
+        var popup_7c7b257086b3f88021ca95cc2b5618b8 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_242e663ab7550dc9751b3fb373dd361b = $(`<div id="html_242e663ab7550dc9751b3fb373dd361b" style="width: 100.0%; height: 100.0%;">Focus Rank: 19<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Kirkwood St & Elmer St<br>Incidents: 60<br>Dominant Crime: ASSAULT (9)<br>Dominant Share: 15.0%<br>Mean Spike Z: 1.26<br>Priority Score: 0.137</div>`)[0];
-                popup_a5b149e5ee9ee51c93643b2b61984c1a.setContent(html_242e663ab7550dc9751b3fb373dd361b);
+                var html_1e6b682ccb12eb838e8916d3107597e2 = $(`<div id="html_1e6b682ccb12eb838e8916d3107597e2" style="width: 100.0%; height: 100.0%;">Focus Rank: 19<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Kirkwood St & Elmer St<br>Incidents: 60<br>Dominant Crime: ASSAULT (9)<br>Dominant Share: 15.0%<br>Mean Spike Z: 1.26<br>Priority Score: 0.137</div>`)[0];
+                popup_7c7b257086b3f88021ca95cc2b5618b8.setContent(html_1e6b682ccb12eb838e8916d3107597e2);
             
         
 
-        circle_marker_c39437b00b3dfd749d121e8c6240a3d4.bindPopup(popup_a5b149e5ee9ee51c93643b2b61984c1a)
+        circle_marker_ba983b23ccfcf2f672d42f79bc07e5a5.bindPopup(popup_7c7b257086b3f88021ca95cc2b5618b8)
         ;
 
         
     
     
-            var circle_marker_fb16eaf7cb4eb487ef9af173989c019a = L.circleMarker(
+            var circle_marker_85b53f221026a06cfc0a4af75c62e2cc = L.circleMarker(
                 [42.3311480090235, -83.1244181405799],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdc0a9ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_1b52b4efcd29c99d6b800ca0f1806088 = L.popup({
+        var popup_888fc96a8154c9b029125b5cd64107ff = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_43da13e187f9488b25dc732eef26779b = $(`<div id="html_43da13e187f9488b25dc732eef26779b" style="width: 100.0%; height: 100.0%;">Focus Rank: 20<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Cicotte St & Michigan Ave<br>Incidents: 126<br>Dominant Crime: FRAUD (26)<br>Dominant Share: 20.6%<br>Mean Spike Z: 0.66<br>Priority Score: 0.134</div>`)[0];
-                popup_1b52b4efcd29c99d6b800ca0f1806088.setContent(html_43da13e187f9488b25dc732eef26779b);
+                var html_e0476f04988899bb274cc81a56ecb2b3 = $(`<div id="html_e0476f04988899bb274cc81a56ecb2b3" style="width: 100.0%; height: 100.0%;">Focus Rank: 20<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Cicotte St & Michigan Ave<br>Incidents: 126<br>Dominant Crime: FRAUD (26)<br>Dominant Share: 20.6%<br>Mean Spike Z: 0.66<br>Priority Score: 0.134</div>`)[0];
+                popup_888fc96a8154c9b029125b5cd64107ff.setContent(html_e0476f04988899bb274cc81a56ecb2b3);
             
         
 
-        circle_marker_fb16eaf7cb4eb487ef9af173989c019a.bindPopup(popup_1b52b4efcd29c99d6b800ca0f1806088)
+        circle_marker_85b53f221026a06cfc0a4af75c62e2cc.bindPopup(popup_888fc96a8154c9b029125b5cd64107ff)
         ;
 
         
     
     
-            var circle_marker_cab79d7be3dd76c0245f1c1dbbdfb849 = L.circleMarker(
+            var circle_marker_791e984e6b358a8c1ea8f7374be42acd = L.circleMarker(
                 [42.3114533991606, -83.1310120661393],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdc4aeff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_e0df216a411d4f745dcc3024f837eb57 = L.popup({
+        var popup_731c82179ed0e991b5ff18fe23a20112 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_aefe68fa550b6dbfcf7484ece80e932f = $(`<div id="html_aefe68fa550b6dbfcf7484ece80e932f" style="width: 100.0%; height: 100.0%;">Focus Rank: 21<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: W Vernor Hwy & Pearl St<br>Incidents: 115<br>Dominant Crime: ASSAULT (21)<br>Dominant Share: 18.3%<br>Mean Spike Z: 0.72<br>Priority Score: 0.131</div>`)[0];
-                popup_e0df216a411d4f745dcc3024f837eb57.setContent(html_aefe68fa550b6dbfcf7484ece80e932f);
+                var html_b43e9f0b8c0efd8d165189956ef6ebc7 = $(`<div id="html_b43e9f0b8c0efd8d165189956ef6ebc7" style="width: 100.0%; height: 100.0%;">Focus Rank: 21<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: W Vernor Hwy & Pearl St<br>Incidents: 115<br>Dominant Crime: ASSAULT (21)<br>Dominant Share: 18.3%<br>Mean Spike Z: 0.72<br>Priority Score: 0.131</div>`)[0];
+                popup_731c82179ed0e991b5ff18fe23a20112.setContent(html_b43e9f0b8c0efd8d165189956ef6ebc7);
             
         
 
-        circle_marker_cab79d7be3dd76c0245f1c1dbbdfb849.bindPopup(popup_e0df216a411d4f745dcc3024f837eb57)
+        circle_marker_791e984e6b358a8c1ea8f7374be42acd.bindPopup(popup_731c82179ed0e991b5ff18fe23a20112)
         ;
 
         
     
     
-            var circle_marker_d52c6fca24e2fc67ec015e1e3c9790cd = L.circleMarker(
+            var circle_marker_ebbc80a948ad1481e3091b4906914679 = L.circleMarker(
                 [42.3097769365334, -83.0952301636094],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fdc6b0ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_38aa261df35d99a72fe4102b361aad56 = L.popup({
+        var popup_e3a75aeadebdc99d42149d70150407fa = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_9336bbeb424fd86cf0c0df9c82da3ede = $(`<div id="html_9336bbeb424fd86cf0c0df9c82da3ede" style="width: 100.0%; height: 100.0%;">Focus Rank: 22<br>Precinct: 04<br>Neighborhood: Delray<br>Nearest Intersection: W Fort St & Junction St<br>Incidents: 30<br>Dominant Crime: LARCENY (9)<br>Dominant Share: 30.0%<br>Mean Spike Z: 1.42<br>Priority Score: 0.130</div>`)[0];
-                popup_38aa261df35d99a72fe4102b361aad56.setContent(html_9336bbeb424fd86cf0c0df9c82da3ede);
+                var html_c3ddd053880afcb07a54c5bb2e86e491 = $(`<div id="html_c3ddd053880afcb07a54c5bb2e86e491" style="width: 100.0%; height: 100.0%;">Focus Rank: 22<br>Precinct: 04<br>Neighborhood: Delray<br>Nearest Intersection: W Fort St & Junction St<br>Incidents: 30<br>Dominant Crime: LARCENY (9)<br>Dominant Share: 30.0%<br>Mean Spike Z: 1.42<br>Priority Score: 0.130</div>`)[0];
+                popup_e3a75aeadebdc99d42149d70150407fa.setContent(html_c3ddd053880afcb07a54c5bb2e86e491);
             
         
 
-        circle_marker_d52c6fca24e2fc67ec015e1e3c9790cd.bindPopup(popup_38aa261df35d99a72fe4102b361aad56)
+        circle_marker_ebbc80a948ad1481e3091b4906914679.bindPopup(popup_e3a75aeadebdc99d42149d70150407fa)
         ;
 
         
     
     
-            var circle_marker_54dbf3427e8d214a894ac0d6a20536c9 = L.circleMarker(
+            var circle_marker_22f872d3a08871327da254aaf37050fd = L.circleMarker(
                 [42.3280706715916, -83.1300672662594],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fecdb9ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_49340c44238b96a39d5092a4f3f3dac4 = L.popup({
+        var popup_33d067cac89efccf44ea5f24ab8b9bd7 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_c23c727240fded26a98f1391801ba043 = $(`<div id="html_c23c727240fded26a98f1391801ba043" style="width: 100.0%; height: 100.0%;">Focus Rank: 23<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Parkinson St & Saint John St<br>Incidents: 107<br>Dominant Crime: ASSAULT (28)<br>Dominant Share: 26.2%<br>Mean Spike Z: 0.71<br>Priority Score: 0.125</div>`)[0];
-                popup_49340c44238b96a39d5092a4f3f3dac4.setContent(html_c23c727240fded26a98f1391801ba043);
+                var html_ca42e424d7a5d8bf52dda30fcdd019b5 = $(`<div id="html_ca42e424d7a5d8bf52dda30fcdd019b5" style="width: 100.0%; height: 100.0%;">Focus Rank: 23<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Parkinson St & Saint John St<br>Incidents: 107<br>Dominant Crime: ASSAULT (28)<br>Dominant Share: 26.2%<br>Mean Spike Z: 0.71<br>Priority Score: 0.125</div>`)[0];
+                popup_33d067cac89efccf44ea5f24ab8b9bd7.setContent(html_ca42e424d7a5d8bf52dda30fcdd019b5);
             
         
 
-        circle_marker_54dbf3427e8d214a894ac0d6a20536c9.bindPopup(popup_49340c44238b96a39d5092a4f3f3dac4)
+        circle_marker_22f872d3a08871327da254aaf37050fd.bindPopup(popup_33d067cac89efccf44ea5f24ab8b9bd7)
         ;
 
         
     
     
-            var circle_marker_fa1b251261e62681021ef9b986efd809 = L.circleMarker(
+            var circle_marker_87a95cbece99a0170ae880c86c49277c = L.circleMarker(
                 [42.2928406967299, -83.1252204477474],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fed5c4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_fb5787337494c800c4da1e5023fbde76 = L.popup({
+        var popup_0be8aaca942211f60aa4e647134286b2 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_f3469ba6414e30b1824afdb7760b32e5 = $(`<div id="html_f3469ba6414e30b1824afdb7760b32e5" style="width: 100.0%; height: 100.0%;">Focus Rank: 24<br>Precinct: 04<br>Neighborhood: Delray<br>Nearest Intersection: S Cobalt St & Melville St<br>Incidents: 41<br>Dominant Crime: STOLEN PROPERTY (7)<br>Dominant Share: 17.1%<br>Mean Spike Z: 1.20<br>Priority Score: 0.120</div>`)[0];
-                popup_fb5787337494c800c4da1e5023fbde76.setContent(html_f3469ba6414e30b1824afdb7760b32e5);
+                var html_074aa6223c666dc0db36a1055bac4d25 = $(`<div id="html_074aa6223c666dc0db36a1055bac4d25" style="width: 100.0%; height: 100.0%;">Focus Rank: 24<br>Precinct: 04<br>Neighborhood: Delray<br>Nearest Intersection: S Cobalt St & Melville St<br>Incidents: 41<br>Dominant Crime: STOLEN PROPERTY (7)<br>Dominant Share: 17.1%<br>Mean Spike Z: 1.20<br>Priority Score: 0.120</div>`)[0];
+                popup_0be8aaca942211f60aa4e647134286b2.setContent(html_074aa6223c666dc0db36a1055bac4d25);
             
         
 
-        circle_marker_fa1b251261e62681021ef9b986efd809.bindPopup(popup_fb5787337494c800c4da1e5023fbde76)
+        circle_marker_87a95cbece99a0170ae880c86c49277c.bindPopup(popup_0be8aaca942211f60aa4e647134286b2)
         ;
 
         
     
     
-            var circle_marker_a3b48ed22d7b9e7b12dd4d5008c2b70c = L.circleMarker(
+            var circle_marker_327fe1f546f030dfe098cb66c97f42ac = L.circleMarker(
                 [42.331163128617, -83.1136907009028],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fed5c4ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_58890a63592c84bf4097d5b15e0f8550 = L.popup({
+        var popup_922676a96b8426ec9bca679b983e90d3 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_4914f51bc9f5efbec07f45c1b72578da = $(`<div id="html_4914f51bc9f5efbec07f45c1b72578da" style="width: 100.0%; height: 100.0%;">Focus Rank: 25<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: N Campbell St & Michigan Ave<br>Incidents: 81<br>Dominant Crime: ASSAULT (17)<br>Dominant Share: 21.0%<br>Mean Spike Z: 0.86<br>Priority Score: 0.120</div>`)[0];
-                popup_58890a63592c84bf4097d5b15e0f8550.setContent(html_4914f51bc9f5efbec07f45c1b72578da);
+                var html_8f0b5dc0c94fd298326dec3351fd71db = $(`<div id="html_8f0b5dc0c94fd298326dec3351fd71db" style="width: 100.0%; height: 100.0%;">Focus Rank: 25<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: N Campbell St & Michigan Ave<br>Incidents: 81<br>Dominant Crime: ASSAULT (17)<br>Dominant Share: 21.0%<br>Mean Spike Z: 0.86<br>Priority Score: 0.120</div>`)[0];
+                popup_922676a96b8426ec9bca679b983e90d3.setContent(html_8f0b5dc0c94fd298326dec3351fd71db);
             
         
 
-        circle_marker_a3b48ed22d7b9e7b12dd4d5008c2b70c.bindPopup(popup_58890a63592c84bf4097d5b15e0f8550)
+        circle_marker_327fe1f546f030dfe098cb66c97f42ac.bindPopup(popup_922676a96b8426ec9bca679b983e90d3)
         ;
 
         
     
     
-            var circle_marker_74d14bb0a9c9c193a7a2243368f20e34 = L.circleMarker(
+            var circle_marker_d9af524afcb135b9c574c7379a90061d = L.circleMarker(
                 [42.303948451393865, -83.12799423433437],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fed6c6ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_f3e1d8e03aff64b626f77ffa99a2a9b0 = L.popup({
+        var popup_9d778196a7dbbe502e8561677a142a99 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_d565294a838c0af1ee053de394d5edc6 = $(`<div id="html_d565294a838c0af1ee053de394d5edc6" style="width: 100.0%; height: 100.0%;">Focus Rank: 26<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: Lawndale St & Homer St<br>Incidents: 134<br>Dominant Crime: ASSAULT (42)<br>Dominant Share: 31.3%<br>Mean Spike Z: 0.40<br>Priority Score: 0.119</div>`)[0];
-                popup_f3e1d8e03aff64b626f77ffa99a2a9b0.setContent(html_d565294a838c0af1ee053de394d5edc6);
+                var html_b0999fb0c13867da177cdc69e1701999 = $(`<div id="html_b0999fb0c13867da177cdc69e1701999" style="width: 100.0%; height: 100.0%;">Focus Rank: 26<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: Lawndale St & Homer St<br>Incidents: 134<br>Dominant Crime: ASSAULT (42)<br>Dominant Share: 31.3%<br>Mean Spike Z: 0.40<br>Priority Score: 0.119</div>`)[0];
+                popup_9d778196a7dbbe502e8561677a142a99.setContent(html_b0999fb0c13867da177cdc69e1701999);
             
         
 
-        circle_marker_74d14bb0a9c9c193a7a2243368f20e34.bindPopup(popup_f3e1d8e03aff64b626f77ffa99a2a9b0)
+        circle_marker_d9af524afcb135b9c574c7379a90061d.bindPopup(popup_9d778196a7dbbe502e8561677a142a99)
         ;
 
         
     
     
-            var circle_marker_003955cb2e6f2a1ad04c3dc5068712f5 = L.circleMarker(
+            var circle_marker_657267b79e8d645386011263012d7b24 = L.circleMarker(
                 [42.3311581828078, -83.1155268312082],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fed8c7ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_e4fb84077f6bb90c94bda1f95cf2f7db = L.popup({
+        var popup_e48d0db434b18f3e0102f4f38f492b4b = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_898e6500aff119c7080629903d522ae3 = $(`<div id="html_898e6500aff119c7080629903d522ae3" style="width: 100.0%; height: 100.0%;">Focus Rank: 27<br>Precinct: 04<br>Neighborhood: Chadsey Condon<br>Nearest Intersection: Wesson St & Michigan Ave<br>Incidents: 129<br>Dominant Crime: ASSAULT (31)<br>Dominant Share: 24.0%<br>Mean Spike Z: 0.43<br>Priority Score: 0.118</div>`)[0];
-                popup_e4fb84077f6bb90c94bda1f95cf2f7db.setContent(html_898e6500aff119c7080629903d522ae3);
+                var html_907258aa3688b14f09eb8a4677602c6d = $(`<div id="html_907258aa3688b14f09eb8a4677602c6d" style="width: 100.0%; height: 100.0%;">Focus Rank: 27<br>Precinct: 04<br>Neighborhood: Chadsey Condon<br>Nearest Intersection: Wesson St & Michigan Ave<br>Incidents: 129<br>Dominant Crime: ASSAULT (31)<br>Dominant Share: 24.0%<br>Mean Spike Z: 0.43<br>Priority Score: 0.118</div>`)[0];
+                popup_e48d0db434b18f3e0102f4f38f492b4b.setContent(html_907258aa3688b14f09eb8a4677602c6d);
             
         
 
-        circle_marker_003955cb2e6f2a1ad04c3dc5068712f5.bindPopup(popup_e4fb84077f6bb90c94bda1f95cf2f7db)
+        circle_marker_657267b79e8d645386011263012d7b24.bindPopup(popup_e48d0db434b18f3e0102f4f38f492b4b)
         ;
 
         
     
     
-            var circle_marker_2c290f970ac331b95abad7b691109f38 = L.circleMarker(
+            var circle_marker_217c01b7509d765f976c29e211beb0c2 = L.circleMarker(
                 [42.3163595822016, -83.0862537967053],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fed9c9ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_9b5405889d4028f64d8cc640c1c7072f = L.popup({
+        var popup_8d45374aeae30a44dc725845589c6b21 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_99b15c8ce85a94c1264932cc295c695b = $(`<div id="html_99b15c8ce85a94c1264932cc295c695b" style="width: 100.0%; height: 100.0%;">Focus Rank: 28<br>Precinct: 04<br>Neighborhood: Hubbard Farms<br>Nearest Intersection: W Lafayette Blvd & Vinewood St<br>Incidents: 43<br>Dominant Crime: LARCENY (19)<br>Dominant Share: 44.2%<br>Mean Spike Z: 1.15<br>Priority Score: 0.117</div>`)[0];
-                popup_9b5405889d4028f64d8cc640c1c7072f.setContent(html_99b15c8ce85a94c1264932cc295c695b);
+                var html_93a1f594b53686418cafe9fae457d173 = $(`<div id="html_93a1f594b53686418cafe9fae457d173" style="width: 100.0%; height: 100.0%;">Focus Rank: 28<br>Precinct: 04<br>Neighborhood: Hubbard Farms<br>Nearest Intersection: W Lafayette Blvd & Vinewood St<br>Incidents: 43<br>Dominant Crime: LARCENY (19)<br>Dominant Share: 44.2%<br>Mean Spike Z: 1.15<br>Priority Score: 0.117</div>`)[0];
+                popup_8d45374aeae30a44dc725845589c6b21.setContent(html_93a1f594b53686418cafe9fae457d173);
             
         
 
-        circle_marker_2c290f970ac331b95abad7b691109f38.bindPopup(popup_9b5405889d4028f64d8cc640c1c7072f)
+        circle_marker_217c01b7509d765f976c29e211beb0c2.bindPopup(popup_8d45374aeae30a44dc725845589c6b21)
         ;
 
         
     
     
-            var circle_marker_3d0b4d8653315e3287d240692eb4ea06 = L.circleMarker(
+            var circle_marker_57373ce51f63ee99f0c91243c68c6d60 = L.circleMarker(
                 [42.3183064895497, -83.09948971947],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedbccff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_4d6cd0c768fd3d8f028156c667ef0424 = L.popup({
+        var popup_fd332f92478e811e794015b15fd42f4f = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_98c2168922f8443ff63d811f390ae296 = $(`<div id="html_98c2168922f8443ff63d811f390ae296" style="width: 100.0%; height: 100.0%;">Focus Rank: 29<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: W Vernor Hwy & Morrell St<br>Incidents: 89<br>Dominant Crime: ASSAULT (27)<br>Dominant Share: 30.3%<br>Mean Spike Z: 0.75<br>Priority Score: 0.116</div>`)[0];
-                popup_4d6cd0c768fd3d8f028156c667ef0424.setContent(html_98c2168922f8443ff63d811f390ae296);
+                var html_aab0f96393cb0708159f4015abaf7f3a = $(`<div id="html_aab0f96393cb0708159f4015abaf7f3a" style="width: 100.0%; height: 100.0%;">Focus Rank: 29<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: W Vernor Hwy & Morrell St<br>Incidents: 89<br>Dominant Crime: ASSAULT (27)<br>Dominant Share: 30.3%<br>Mean Spike Z: 0.75<br>Priority Score: 0.116</div>`)[0];
+                popup_fd332f92478e811e794015b15fd42f4f.setContent(html_aab0f96393cb0708159f4015abaf7f3a);
             
         
 
-        circle_marker_3d0b4d8653315e3287d240692eb4ea06.bindPopup(popup_4d6cd0c768fd3d8f028156c667ef0424)
+        circle_marker_57373ce51f63ee99f0c91243c68c6d60.bindPopup(popup_fd332f92478e811e794015b15fd42f4f)
         ;
 
         
     
     
-            var circle_marker_1554a55e36efe17f2d8bc515475fcaf4 = L.circleMarker(
+            var circle_marker_535d4c3c1cff0aa88334f6309f3c7039 = L.circleMarker(
                 [42.3300210928404, -83.1474912281066],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fedccdff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_3b61536991765f0f9d1635ba1876436e = L.popup({
+        var popup_8d6e4e4c4363a50b063cb113be92f83a = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_954708bbbc1410e475ce545d66a09baa = $(`<div id="html_954708bbbc1410e475ce545d66a09baa" style="width: 100.0%; height: 100.0%;">Focus Rank: 30<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Michigan Ave & Trenton St<br>Incidents: 54<br>Dominant Crime: ASSAULT (14)<br>Dominant Share: 25.9%<br>Mean Spike Z: 1.03<br>Priority Score: 0.115</div>`)[0];
-                popup_3b61536991765f0f9d1635ba1876436e.setContent(html_954708bbbc1410e475ce545d66a09baa);
+                var html_6749c5c2beaa070e5efe6dd6ee357f33 = $(`<div id="html_6749c5c2beaa070e5efe6dd6ee357f33" style="width: 100.0%; height: 100.0%;">Focus Rank: 30<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Michigan Ave & Trenton St<br>Incidents: 54<br>Dominant Crime: ASSAULT (14)<br>Dominant Share: 25.9%<br>Mean Spike Z: 1.03<br>Priority Score: 0.115</div>`)[0];
+                popup_8d6e4e4c4363a50b063cb113be92f83a.setContent(html_6749c5c2beaa070e5efe6dd6ee357f33);
             
         
 
-        circle_marker_1554a55e36efe17f2d8bc515475fcaf4.bindPopup(popup_3b61536991765f0f9d1635ba1876436e)
+        circle_marker_535d4c3c1cff0aa88334f6309f3c7039.bindPopup(popup_8d6e4e4c4363a50b063cb113be92f83a)
         ;
 
         
     
     
-            var circle_marker_4faeb46e1bf74bb58e494eff2112cab5 = L.circleMarker(
+            var circle_marker_03e0fc3c46c521ee0c39478fb70a8d8f = L.circleMarker(
                 [42.3170176069227, -83.1037903867316],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#feddceff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_082f5e42f9ad872f41b2e22a9d8071b4 = L.popup({
+        var popup_2aa795b613b57c5a10be9929e2dbb886 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_16cf52007f42f9c839046bf446c0089f = $(`<div id="html_16cf52007f42f9c839046bf446c0089f" style="width: 100.0%; height: 100.0%;">Focus Rank: 31<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: W Vernor Hwy & Campbell St<br>Incidents: 98<br>Dominant Crime: FRAUD (32)<br>Dominant Share: 32.7%<br>Mean Spike Z: 0.66<br>Priority Score: 0.115</div>`)[0];
-                popup_082f5e42f9ad872f41b2e22a9d8071b4.setContent(html_16cf52007f42f9c839046bf446c0089f);
+                var html_348a9924c8247524a35b5fe03330ce13 = $(`<div id="html_348a9924c8247524a35b5fe03330ce13" style="width: 100.0%; height: 100.0%;">Focus Rank: 31<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: W Vernor Hwy & Campbell St<br>Incidents: 98<br>Dominant Crime: FRAUD (32)<br>Dominant Share: 32.7%<br>Mean Spike Z: 0.66<br>Priority Score: 0.115</div>`)[0];
+                popup_2aa795b613b57c5a10be9929e2dbb886.setContent(html_348a9924c8247524a35b5fe03330ce13);
             
         
 
-        circle_marker_4faeb46e1bf74bb58e494eff2112cab5.bindPopup(popup_082f5e42f9ad872f41b2e22a9d8071b4)
+        circle_marker_03e0fc3c46c521ee0c39478fb70a8d8f.bindPopup(popup_2aa795b613b57c5a10be9929e2dbb886)
         ;
 
         
     
     
-            var circle_marker_185b92cd33252885ce826ebbf09c7697 = L.circleMarker(
+            var circle_marker_fcc6b96158b7891dd48f1995990c0b14 = L.circleMarker(
                 [42.31949988136407, -83.10601253420228],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#feddceff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_94247f2ac1acb9e96f747aecd09454a9 = L.popup({
+        var popup_deb75cf9a73269476b5b7e7045c41e07 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_2add3b91a63c91b8a77f8264e2b22f02 = $(`<div id="html_2add3b91a63c91b8a77f8264e2b22f02" style="width: 100.0%; height: 100.0%;">Focus Rank: 32<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: Toledo St & Campbell St<br>Incidents: 42<br>Dominant Crime: ASSAULT (8)<br>Dominant Share: 19.0%<br>Mean Spike Z: 1.12<br>Priority Score: 0.115</div>`)[0];
-                popup_94247f2ac1acb9e96f747aecd09454a9.setContent(html_2add3b91a63c91b8a77f8264e2b22f02);
+                var html_570416f3f95221a078118ce3ab7aa709 = $(`<div id="html_570416f3f95221a078118ce3ab7aa709" style="width: 100.0%; height: 100.0%;">Focus Rank: 32<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: Toledo St & Campbell St<br>Incidents: 42<br>Dominant Crime: ASSAULT (8)<br>Dominant Share: 19.0%<br>Mean Spike Z: 1.12<br>Priority Score: 0.115</div>`)[0];
+                popup_deb75cf9a73269476b5b7e7045c41e07.setContent(html_570416f3f95221a078118ce3ab7aa709);
             
         
 
-        circle_marker_185b92cd33252885ce826ebbf09c7697.bindPopup(popup_94247f2ac1acb9e96f747aecd09454a9)
+        circle_marker_fcc6b96158b7891dd48f1995990c0b14.bindPopup(popup_deb75cf9a73269476b5b7e7045c41e07)
         ;
 
         
     
     
-            var circle_marker_53cfa5f9e22a1460fdf9d6ac0d78e02a = L.circleMarker(
+            var circle_marker_662ce6b86b7d742f95205651a5454457 = L.circleMarker(
                 [42.3358058180196, -83.1383549142015],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#feddcfff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_a424625f26e8851f34f37c31765a1d6c = L.popup({
+        var popup_59adc1d934a2bb84612d65265cf2052a = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_ca7431103ddc42d00a8e5ce4931fa7cb = $(`<div id="html_ca7431103ddc42d00a8e5ce4931fa7cb" style="width: 100.0%; height: 100.0%;">Focus Rank: 33<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: McGraw St & Tarnow St<br>Incidents: 109<br>Dominant Crime: ASSAULT (26)<br>Dominant Share: 23.9%<br>Mean Spike Z: 0.56<br>Priority Score: 0.115</div>`)[0];
-                popup_a424625f26e8851f34f37c31765a1d6c.setContent(html_ca7431103ddc42d00a8e5ce4931fa7cb);
+                var html_29646363045807ff8c6bf728d53df460 = $(`<div id="html_29646363045807ff8c6bf728d53df460" style="width: 100.0%; height: 100.0%;">Focus Rank: 33<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: McGraw St & Tarnow St<br>Incidents: 109<br>Dominant Crime: ASSAULT (26)<br>Dominant Share: 23.9%<br>Mean Spike Z: 0.56<br>Priority Score: 0.115</div>`)[0];
+                popup_59adc1d934a2bb84612d65265cf2052a.setContent(html_29646363045807ff8c6bf728d53df460);
             
         
 
-        circle_marker_53cfa5f9e22a1460fdf9d6ac0d78e02a.bindPopup(popup_a424625f26e8851f34f37c31765a1d6c)
+        circle_marker_662ce6b86b7d742f95205651a5454457.bindPopup(popup_59adc1d934a2bb84612d65265cf2052a)
         ;
 
         
     
     
-            var circle_marker_d8ed8af9e82494ffe1e9136a3dcc980d = L.circleMarker(
+            var circle_marker_77374ed749cfb56c3c09081afb45d49c = L.circleMarker(
                 [42.31224181892489, -83.1184397563356],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee1d3ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_a42b0269415afb8916942013a405f5e8 = L.popup({
+        var popup_de2cb1b46d9a9e06226dfdbca58b6372 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_879cd4dba6e20253fa102570dbb297a0 = $(`<div id="html_879cd4dba6e20253fa102570dbb297a0" style="width: 100.0%; height: 100.0%;">Focus Rank: 34<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: N Green St & Navy St<br>Incidents: 52<br>Dominant Crime: ASSAULT (12)<br>Dominant Share: 23.1%<br>Mean Spike Z: 1.01<br>Priority Score: 0.112</div>`)[0];
-                popup_a42b0269415afb8916942013a405f5e8.setContent(html_879cd4dba6e20253fa102570dbb297a0);
+                var html_98d0fb40c9eec07bbea134870b19dc7c = $(`<div id="html_98d0fb40c9eec07bbea134870b19dc7c" style="width: 100.0%; height: 100.0%;">Focus Rank: 34<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: N Green St & Navy St<br>Incidents: 52<br>Dominant Crime: ASSAULT (12)<br>Dominant Share: 23.1%<br>Mean Spike Z: 1.01<br>Priority Score: 0.112</div>`)[0];
+                popup_de2cb1b46d9a9e06226dfdbca58b6372.setContent(html_98d0fb40c9eec07bbea134870b19dc7c);
             
         
 
-        circle_marker_d8ed8af9e82494ffe1e9136a3dcc980d.bindPopup(popup_a42b0269415afb8916942013a405f5e8)
+        circle_marker_77374ed749cfb56c3c09081afb45d49c.bindPopup(popup_de2cb1b46d9a9e06226dfdbca58b6372)
         ;
 
         
     
     
-            var circle_marker_9dfa97e763a7e8353f49c71f75e380fc = L.circleMarker(
+            var circle_marker_88662934896eaee820acb0846377dd4f = L.circleMarker(
                 [42.3149827250738, -83.0965887107678],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee1d3ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_17f8fc64522180ca34818124f37edade = L.popup({
+        var popup_b0fc6fdd8e7a9d877e4cb5904f675fc3 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_7385ee4ba7ba6f4597f3fc91c3c73294 = $(`<div id="html_7385ee4ba7ba6f4597f3fc91c3c73294" style="width: 100.0%; height: 100.0%;">Focus Rank: 35<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: Lansing St & Christiancy St<br>Incidents: 65<br>Dominant Crime: DAMAGE TO PROPERTY (12)<br>Dominant Share: 18.5%<br>Mean Spike Z: 0.90<br>Priority Score: 0.112</div>`)[0];
-                popup_17f8fc64522180ca34818124f37edade.setContent(html_7385ee4ba7ba6f4597f3fc91c3c73294);
+                var html_3333cd4f02e5875003b382319459a85b = $(`<div id="html_3333cd4f02e5875003b382319459a85b" style="width: 100.0%; height: 100.0%;">Focus Rank: 35<br>Precinct: 04<br>Neighborhood: Central Southwest<br>Nearest Intersection: Lansing St & Christiancy St<br>Incidents: 65<br>Dominant Crime: DAMAGE TO PROPERTY (12)<br>Dominant Share: 18.5%<br>Mean Spike Z: 0.90<br>Priority Score: 0.112</div>`)[0];
+                popup_b0fc6fdd8e7a9d877e4cb5904f675fc3.setContent(html_3333cd4f02e5875003b382319459a85b);
             
         
 
-        circle_marker_9dfa97e763a7e8353f49c71f75e380fc.bindPopup(popup_17f8fc64522180ca34818124f37edade)
+        circle_marker_88662934896eaee820acb0846377dd4f.bindPopup(popup_b0fc6fdd8e7a9d877e4cb5904f675fc3)
         ;
 
         
     
     
-            var circle_marker_e45ff6226a1aba1a8c79d5ce5f14b966 = L.circleMarker(
+            var circle_marker_4b1dd379552a24e5296486d555d6c861 = L.circleMarker(
                 [42.2667052584203, -83.1635326851487],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee2d5ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_bedc67d4d8acc2834ae57ac79bb0f460 = L.popup({
+        var popup_5bde5b55c02159d959262080e2a203f4 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_6e806b22ef3fc1de293c5d9843cdaf9b = $(`<div id="html_6e806b22ef3fc1de293c5d9843cdaf9b" style="width: 100.0%; height: 100.0%;">Focus Rank: 36<br>Precinct: 04<br>Neighborhood: Boynton<br>Nearest Intersection: S Fort St & Francis St<br>Incidents: 97<br>Dominant Crime: FRAUD (31)<br>Dominant Share: 32.0%<br>Mean Spike Z: 0.62<br>Priority Score: 0.112</div>`)[0];
-                popup_bedc67d4d8acc2834ae57ac79bb0f460.setContent(html_6e806b22ef3fc1de293c5d9843cdaf9b);
+                var html_1fb4675ca190749eba578432fc63f174 = $(`<div id="html_1fb4675ca190749eba578432fc63f174" style="width: 100.0%; height: 100.0%;">Focus Rank: 36<br>Precinct: 04<br>Neighborhood: Boynton<br>Nearest Intersection: S Fort St & Francis St<br>Incidents: 97<br>Dominant Crime: FRAUD (31)<br>Dominant Share: 32.0%<br>Mean Spike Z: 0.62<br>Priority Score: 0.112</div>`)[0];
+                popup_5bde5b55c02159d959262080e2a203f4.setContent(html_1fb4675ca190749eba578432fc63f174);
             
         
 
-        circle_marker_e45ff6226a1aba1a8c79d5ce5f14b966.bindPopup(popup_bedc67d4d8acc2834ae57ac79bb0f460)
+        circle_marker_4b1dd379552a24e5296486d555d6c861.bindPopup(popup_5bde5b55c02159d959262080e2a203f4)
         ;
 
         
     
     
-            var circle_marker_83dc7975e4712b0399c01241a9d4e5eb = L.circleMarker(
+            var circle_marker_187f3ce856280a6edcf05bee47fb819b = L.circleMarker(
                 [42.3060066701791, -83.1303108865695],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee3d6ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_b6314d222ce97e6b0ea4a423069da25d = L.popup({
+        var popup_f5c697b9f2fb6de3d319ae59b587ce24 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_4aef0b546d02d1cc7324088bb5dd127d = $(`<div id="html_4aef0b546d02d1cc7324088bb5dd127d" style="width: 100.0%; height: 100.0%;">Focus Rank: 37<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: Lawndale St & Lane St<br>Incidents: 114<br>Dominant Crime: ASSAULT (25)<br>Dominant Share: 21.9%<br>Mean Spike Z: 0.47<br>Priority Score: 0.111</div>`)[0];
-                popup_b6314d222ce97e6b0ea4a423069da25d.setContent(html_4aef0b546d02d1cc7324088bb5dd127d);
+                var html_06b2ca7f7b7a824bf5756b3d048cce69 = $(`<div id="html_06b2ca7f7b7a824bf5756b3d048cce69" style="width: 100.0%; height: 100.0%;">Focus Rank: 37<br>Precinct: 04<br>Neighborhood: Springwells<br>Nearest Intersection: Lawndale St & Lane St<br>Incidents: 114<br>Dominant Crime: ASSAULT (25)<br>Dominant Share: 21.9%<br>Mean Spike Z: 0.47<br>Priority Score: 0.111</div>`)[0];
+                popup_f5c697b9f2fb6de3d319ae59b587ce24.setContent(html_06b2ca7f7b7a824bf5756b3d048cce69);
             
         
 
-        circle_marker_83dc7975e4712b0399c01241a9d4e5eb.bindPopup(popup_b6314d222ce97e6b0ea4a423069da25d)
+        circle_marker_187f3ce856280a6edcf05bee47fb819b.bindPopup(popup_f5c697b9f2fb6de3d319ae59b587ce24)
         ;
 
         
     
     
-            var circle_marker_44170ab657e4202080b845a2b05c320f = L.circleMarker(
+            var circle_marker_2eeb8bddd0c6421ef8d0fa7695daca7a = L.circleMarker(
                 [42.338192449235194, -83.1376559926789],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee4d7ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_eae9c548065e804ea5e1e9d96b16cc93 = L.popup({
+        var popup_36ed05d59fba9341074c5242d0abb972 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_d9a040e3de49a9314d12543f7ab6a941 = $(`<div id="html_d9a040e3de49a9314d12543f7ab6a941" style="width: 100.0%; height: 100.0%;">Focus Rank: 38<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Chopin St & Wagner St<br>Incidents: 94<br>Dominant Crime: ASSAULT (18)<br>Dominant Share: 19.1%<br>Mean Spike Z: 0.63<br>Priority Score: 0.111</div>`)[0];
-                popup_eae9c548065e804ea5e1e9d96b16cc93.setContent(html_d9a040e3de49a9314d12543f7ab6a941);
+                var html_d78217fc33b7da52cc8d42a4aa28a6c8 = $(`<div id="html_d78217fc33b7da52cc8d42a4aa28a6c8" style="width: 100.0%; height: 100.0%;">Focus Rank: 38<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Chopin St & Wagner St<br>Incidents: 94<br>Dominant Crime: ASSAULT (18)<br>Dominant Share: 19.1%<br>Mean Spike Z: 0.63<br>Priority Score: 0.111</div>`)[0];
+                popup_36ed05d59fba9341074c5242d0abb972.setContent(html_d78217fc33b7da52cc8d42a4aa28a6c8);
             
         
 
-        circle_marker_44170ab657e4202080b845a2b05c320f.bindPopup(popup_eae9c548065e804ea5e1e9d96b16cc93)
+        circle_marker_2eeb8bddd0c6421ef8d0fa7695daca7a.bindPopup(popup_36ed05d59fba9341074c5242d0abb972)
         ;
 
         
     
     
-            var circle_marker_72c138678d89083edb8f71dd74fcc37b = L.circleMarker(
+            var circle_marker_38aad3108772db566c5791d264441729 = L.circleMarker(
                 [42.33173330088631, -83.1411336848418],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee4d8ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_1b3eae9cfcfdc888afd97bf43754ea61 = L.popup({
+        var popup_96d69360ec8f7633ea60562fe3df395c = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_ac308491fb9f1109081dbd0b059ddec3 = $(`<div id="html_ac308491fb9f1109081dbd0b059ddec3" style="width: 100.0%; height: 100.0%;">Focus Rank: 39<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Michigan Ave & Lumley St<br>Incidents: 135<br>Dominant Crime: FRAUD (37)<br>Dominant Share: 27.4%<br>Mean Spike Z: 0.28<br>Priority Score: 0.110</div>`)[0];
-                popup_1b3eae9cfcfdc888afd97bf43754ea61.setContent(html_ac308491fb9f1109081dbd0b059ddec3);
+                var html_6ba503e7a256739f9aa1c89ded7c8405 = $(`<div id="html_6ba503e7a256739f9aa1c89ded7c8405" style="width: 100.0%; height: 100.0%;">Focus Rank: 39<br>Precinct: 04<br>Neighborhood: Claytown<br>Nearest Intersection: Michigan Ave & Lumley St<br>Incidents: 135<br>Dominant Crime: FRAUD (37)<br>Dominant Share: 27.4%<br>Mean Spike Z: 0.28<br>Priority Score: 0.110</div>`)[0];
+                popup_96d69360ec8f7633ea60562fe3df395c.setContent(html_6ba503e7a256739f9aa1c89ded7c8405);
             
         
 
-        circle_marker_72c138678d89083edb8f71dd74fcc37b.bindPopup(popup_1b3eae9cfcfdc888afd97bf43754ea61)
+        circle_marker_38aad3108772db566c5791d264441729.bindPopup(popup_96d69360ec8f7633ea60562fe3df395c)
         ;
 
         
     
     
-            var circle_marker_267b5d3e0a4d9adce82182ec9f8b878f = L.circleMarker(
+            var circle_marker_f6f15f9156ff4e65c170cf7eb148f32e = L.circleMarker(
                 [42.3260512877905, -83.07604375138379],
                 {"bubblingMouseEvents": true, "color": "#7f0000", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fee5d9ff", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
-            ).addTo(map_762a44262971de8d6460c8b6c50740d1);
+            ).addTo(map_b87c9b6faec2f204e7f07b947f7538e5);
         
     
-        var popup_8b5ea13dc9a9c952ef811cf2ce99d5d2 = L.popup({
+        var popup_4cb6ec20fee3f5090795d6d43055e1ff = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_ae556a7eb409f554ad1af7a48dbc7318 = $(`<div id="html_ae556a7eb409f554ad1af7a48dbc7318" style="width: 100.0%; height: 100.0%;">Focus Rank: 40<br>Precinct: 04<br>Neighborhood: Hubbard Richard<br>Nearest Intersection: Bagley St & 16th St<br>Incidents: 34<br>Dominant Crime: LARCENY (16)<br>Dominant Share: 47.1%<br>Mean Spike Z: 1.12<br>Priority Score: 0.109</div>`)[0];
-                popup_8b5ea13dc9a9c952ef811cf2ce99d5d2.setContent(html_ae556a7eb409f554ad1af7a48dbc7318);
+                var html_bfb2511bbfc9b58d7b710b63e61ac8f5 = $(`<div id="html_bfb2511bbfc9b58d7b710b63e61ac8f5" style="width: 100.0%; height: 100.0%;">Focus Rank: 40<br>Precinct: 04<br>Neighborhood: Hubbard Richard<br>Nearest Intersection: Bagley St & 16th St<br>Incidents: 34<br>Dominant Crime: LARCENY (16)<br>Dominant Share: 47.1%<br>Mean Spike Z: 1.12<br>Priority Score: 0.109</div>`)[0];
+                popup_4cb6ec20fee3f5090795d6d43055e1ff.setContent(html_bfb2511bbfc9b58d7b710b63e61ac8f5);
             
         
 
-        circle_marker_267b5d3e0a4d9adce82182ec9f8b878f.bindPopup(popup_8b5ea13dc9a9c952ef811cf2ce99d5d2)
+        circle_marker_f6f15f9156ff4e65c170cf7eb148f32e.bindPopup(popup_4cb6ec20fee3f5090795d6d43055e1ff)
         ;
 
         
